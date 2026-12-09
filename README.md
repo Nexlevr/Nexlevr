@@ -10,17 +10,11 @@
 
 <br />
 
-[**Services for Businesses**](#-services-for-businesses) ·
-[**Free Student Internship**](#-free-internship-program-for-students) ·
-[**Internship Flow**](#-student-internship-flow) ·
-[**FAQ**](#-students--interns-faq) ·
-[**Contact & Community**](#-permanent-contact--community-links)
-
 </div>
 
 ---
 
-> ### Students — Ready to start?
+> ### Students, Ready to start?
 > **[Apply for the Free Internship →](https://forms.gle/HyfprducMprNCnbH9)** &nbsp;|&nbsp; **[Watch how it works (YouTube) →](https://www.youtube.com/watch?v=7WZcKpIyZ5A)**
 
 ---
@@ -28,13 +22,6 @@
 ## Services for Businesses
 
 Many businesses know AI matters but don't know where to start, or lack the team to build with it. **Nexlevr** brings strategy, design, and engineering under one roof to turn AI into a practical advantage.
-
-| Practice | The Problem It Solves | What's Included |
-| :--- | :--- | :--- |
-| **Automate**<br><sub>AI agents & automation</sub> | Teams stuck on repetitive sales, support, and operations work, scaling only by adding headcount | AI agents, workflow automation, AI copilots |
-| **Elevate**<br><sub>Branding & web design</sub> | Brands that fail to build trust or convert attention in the first few seconds | Brand identity, high-converting websites, AI visuals, launch content |
-| **Amplify**<br><sub>AI marketing & growth</sub> | Marketing that reaches the wrong people or doesn't turn reach into revenue | AI content engines, performance campaigns, revenue funnels |
-| **Build**<br><sub>Custom AI products</sub> | Off-the-shelf tools that give no edge over competitors | Custom AI platforms, intelligent dashboards, AI strategy, AI-native products |
 
 **Start a business project:** [Book a call](https://cal.com/janeesh) · [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) · `nexlevr@janeeshp.com`
 

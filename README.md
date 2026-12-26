@@ -51,84 +51,20 @@ Students often finish courses with no real experience and nothing to show employ
 | **05** | **Share your work publicly** | Post what you built on LinkedIn, Instagram, GitHub, or another platform and tag **@nexlevr**. Posts, videos, demos, and project links all count. |
 | **06** | **Email your links** | Send your name, domain, track, and post links to `nexlevrverify@gmail.com` before your internship end date. |
 | **07** | **Get verified** | The Nexlevr team reviews your posts and confirms every task in your track is complete. |
-| **08** | **Receive your certificate** | Issued on or before the end date in your offer letter. |
+| **08** | **Receive your certificate** | Sent within one week after your internship end date. |
 
-### Two Ways to Claim Your Certificate
+**Missed your end date?** Apply again for next month. The tasks you already finished still count.
 
-| Option | How It Works |
-| :--- | :--- |
-| **Post and tag (Free)** | Post your completed work publicly, tag **@nexlevr**, and email your name and links to `nexlevrverify@gmail.com` before your end date. |
-| **Donate (Any amount)** | Give whatever you choose to support free resources, workshops, mentorship, and student-led builds. |
+Donations are optional and never needed for a certificate. [Support free learning →](https://nexlevr.janeeshp.com/donate)
 
 ---
 
-## Students & Interns FAQ
+## Questions and Answers
 
-<details open>
-<summary><strong>Is this internship free or paid?</strong></summary>
-<br />
-It is completely free to join—there are no fees. If you'd like to support the community and keep learning free for others, you can make a voluntary donation of any amount.
-</details>
-
-<details>
-<summary><strong>Is this internship remote or offline?</strong></summary>
-<br />
-It is 100% remote and self-paced. You can complete your tasks from anywhere on your own schedule before your end date.
-</details>
-
-<details>
-<summary><strong>Will I get a mentor or trainer?</strong></summary>
-<br />
-No dedicated mentor is assigned, as the program is designed to be self-paced using the curated free resources. However, you can email <code>nexlevr@gmail.com</code> anytime if you have doubts.
-</details>
-
-<details>
-<summary><strong>How do I complete the tasks?</strong></summary>
-<br />
-Pick a domain and track (Beginner, Intermediate, or Advanced), use the free resources listed for that role, and finish every task in the track. Your progress is saved directly in your browser.
-</details>
-
-<details>
-<summary><strong>How can I get my internship certificate?</strong></summary>
-<br />
-Complete every task in at least one full track, post your work publicly tagging <strong>@nexlevr</strong>, and email your name, domain, track, and post links to <code>nexlevrverify@gmail.com</code> before your end date. Once verified, your certificate is issued on or before the end date in your offer letter.
-</details>
-
-<details>
-<summary><strong>Will I receive a stipend?</strong></summary>
-<br />
-No. This is an unpaid, free, proof-of-work learning internship focused on helping you build real portfolio projects and earn a verifiable certificate.
-</details>
-
-<details>
-<summary><strong>What is the purpose of this internship?</strong></summary>
-<br />
-To bridge the gap between finishing courses and having real, public proof of work—demos, code, case studies, and projects—that you can actually show to colleges and recruiters.
-</details>
-
-<details>
-<summary><strong>Should I join this internship or look for other opportunities?</strong></summary>
-<br />
-Because it is fully remote and self-paced, you don't have to choose—you can complete a Nexlevr track alongside college, classes, or other applications to strengthen your portfolio.
-</details>
-
-<details>
-<summary><strong>When can I start working on the tasks?</strong></summary>
-<br />
-Immediately after applying and choosing your domain and track. Just make sure all tasks and submission links are sent before your end date.
-</details>
-
-<details>
-<summary><strong>How can I verify whether my internship certificate is valid?</strong></summary>
-<br />
-Every certificate comes with a unique ID (such as <code>NEX2600001</code>) that colleges, recruiters, or anyone else can look up through the certificate verification portal.
-</details>
-
-<details>
-<summary><strong>What contact details can I provide to my college for HR or mentor verification?</strong></summary>
-<br />
-Provide <code>nexlevr@gmail.com</code> for student and college verification inquiries. The team typically replies within a day.
-</details>
+- **[Search every answer on the website →](https://nexlevr.janeeshp.com/faq)**
+- **[Read them here on GitHub →](FAQ.md)**
+- **[Verify a certificate →](https://nexlevr.janeeshp.com/proof)**
+- **[See every certified intern →](https://github.com/Nexlevr/Intern-Directory)**
 
 ---
 
@@ -137,8 +73,9 @@ Provide <code>nexlevr@gmail.com</code> for student and college verification inqu
 | Category | Details |
 | :--- | :--- |
 | **Business inquiries** | `nexlevr@janeeshp.com` · [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) · [Book a call](https://cal.com/janeesh) |
+| **Website** | [nexlevr.janeeshp.com](https://nexlevr.janeeshp.com) |
 | **Student task submissions** | `nexlevrverify@gmail.com` |
-| **Student questions & support** | `nexlevr@gmail.com` *(typical reply within a day)* |
+| **Student questions & support** | `nexlevrverify@gmail.com` *(typical reply within a day)* |
 | **Video walkthrough** | [Watch how the internship works (YouTube)](https://www.youtube.com/watch?v=7WZcKpIyZ5A) |
 | **Social & code** | [LinkedIn](https://www.linkedin.com/company/103313540/) · [Instagram](https://www.instagram.com/nexlevr/) · [GitHub](https://github.com/Nexlevr) |
 

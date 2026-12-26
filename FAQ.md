@@ -316,14 +316,14 @@ It is completely free to join. We don't charge any fees. If you'd like to suppor
 
 [Donate](https://nexlevr.janeeshp.com/donate)
 
-### Will I receive a stipend?
-<!-- id: stipend | words: salary paid money pay earn -->
+### Will I get any stipend?
+<!-- id: stipend | words: salary paid money pay earn receive paid work job hiring roles vacancy opening client linkedin -->
 
-No. This internship is for learning and for meeting college requirements, so there is no stipend.
+No. This internship is made for college students: you learn by doing, build public proof of work and get the certificate your college asks for. There is no stipend.
 
-If you have strong skills and want paid work, email us your portfolio and proof of work.
+Looking for paid work? We are an agency, and we share our clients' hiring roles on our LinkedIn page. Follow us there and apply when a role fits you.
 
-[Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
+[See hiring roles on LinkedIn](https://www.linkedin.com/company/103313540/)
 
 ### Do I have to donate?
 <!-- id: must-donate | words: compulsory mandatory required certificate payment -->
@@ -386,12 +386,31 @@ Join our WhatsApp channel or follow Nexlevr on LinkedIn.
 ### What is Nexlevr?
 <!-- id: what-is-nexlevr | words: about company studio -->
 
-Nexlevr is an AI innovation and business growth studio founded by Janeesh P. It helps businesses, startups and individuals adapt to the AI era: it builds AI agents, automation, brands, websites, AI marketing and custom AI products for businesses, and runs free, learn-by-doing tasks and internships for students.
+Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh P. It works with businesses, startups and individuals as one partner for strategy, branding, websites, digital marketing, AI automation and custom AI products. It also runs free, learn-by-doing tasks and internships for students.
 
-### What AI services does Nexlevr offer businesses?
+### Is Nexlevr a digital marketing studio?
+<!-- id: digital-marketing-studio | words: agency company digital marketing seo social media -->
+
+Yes. Nexlevr plans and runs digital marketing: content, targeted campaigns, landing pages and funnels. The same team also handles design, websites and AI automation, so your marketing and the things it points to are built together.
+
+[See digital marketing services](https://nexlevr.janeeshp.com/ai-marketing)
+
+### Can Nexlevr handle strategy, design and marketing together?
+<!-- id: strategy-design-marketing | words: one partner full service end to end brand -->
+
+Yes. A project can start with strategy, move into brand and website design, and continue with launch and marketing. You work with one partner throughout instead of passing the work between separate agencies.
+
+### Why should I trust Nexlevr with my project?
+<!-- id: why-trust | words: reliable partner proof review genuine portfolio choose -->
+
+Look at the work before you decide. Our projects are public on the Proof page, with what each one needed and what was built. The founder is named, you can message us directly, and scope and ownership are agreed before work starts.
+
+[See our work](https://nexlevr.janeeshp.com/proof)
+
+### What services does Nexlevr offer businesses?
 <!-- id: what-services | words: services offer products -->
 
-AI agents and workflow automation, AI-powered brand identity and high-converting websites, AI marketing and growth campaigns, and custom AI products, platforms and dashboards built on your own data.
+Digital marketing and growth campaigns, brand identity and high-converting websites, AI agents and workflow automation, and custom AI products, platforms and dashboards built on your own data.
 
 ### How do I start a project with Nexlevr?
 <!-- id: start-a-project | words: contact phone number email call talk human person hire -->

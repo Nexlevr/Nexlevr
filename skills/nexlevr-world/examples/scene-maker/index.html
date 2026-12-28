@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexlevr scene maker</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--red:#DC1411;--black:#13110F;--cream:#FBEEDA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--black);font:500 16px/1.4 "Space Grotesk",Arial,sans-serif}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:100vh}
+#view{position:sticky;top:0;height:100vh;display:grid;place-items:center;padding:28px;background:#EBDCC4}
+#out{display:block;max-width:100%;max-height:calc(100vh - 56px);border-radius:14px;box-shadow:0 14px 40px #13110f30}
+#stage{display:none}
+form{padding:26px 26px 34px;display:grid;gap:20px;align-content:start}
+h1{margin:0;font-size:34px;line-height:1;letter-spacing:-.045em}
+fieldset{border:0;margin:0;padding:0}
+legend,label.t{display:block;padding:0;margin-bottom:8px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:7px}
+input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
+.row label{display:grid;place-items:center;min-height:40px;padding:0 14px;border:2px solid var(--black);border-radius:99px;cursor:pointer;font-weight:700;font-size:15px}
+.row input:checked+span{color:inherit}
+.row label:has(:checked){background:var(--black);color:var(--cream)}
+.row label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.dots label{width:40px;padding:0;background:var(--c)!important}
+.dots label:has(:checked){box-shadow:0 0 0 3px var(--cream),0 0 0 6px var(--red)}
+.dots span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+textarea,select{width:100%;padding:11px 13px;border:2px solid var(--black);border-radius:12px;background:#fff;color:inherit;font:inherit;font-size:16px}
+button{min-height:52px;border:0;border-radius:99px;background:var(--red);color:#fff;font:700 18px/1 "Space Grotesk",Arial,sans-serif;cursor:pointer}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--black);outline-offset:2px}
+p{margin:0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#view{height:58vh;padding:14px;z-index:1}#out{max-height:calc(58vh - 28px)}}
+</style>
+</head>
+<body>
+<main>
+  <div id="view"><canvas id="out" width="1080" height="1350" role="img" aria-label="Your scene"></canvas><canvas id="stage"></canvas></div>
+  <form id="form">
+    <h1>Nexlevr scene maker</h1>
+    <div><label class="t" for="words">Headline</label><textarea id="words" name="words" rows="2">Be the lever.</textarea></div>
+    <fieldset><legend>What he does</legend><div class="row" id="pose"></div></fieldset>
+    <fieldset><legend>Who is with him</legend><div class="row" id="friend"></div></fieldset>
+    <fieldset><legend>Sky</legend><div class="row dots" id="sky"></div></fieldset>
+    <fieldset><legend>Ground</legend><div class="row dots" id="ground"></div></fieldset>
+    <div><label class="t" for="size">Size</label><select id="size" name="size"><option value="1080x1350">Post or carousel, 1080 x 1350</option><option value="1080x1080">Square, 1080 x 1080</option><option value="1080x1920">Story, 1080 x 1920</option><option value="1920x1080">Slide or banner, 1920 x 1080</option></select></div>
+    <button type="submit">Save picture</button>
+    <p id="note" role="status">Loading the robot…</p>
+  </form>
+</main>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module">
+import {createStage, loadRobot, loadFont, shop, helper, person, idea, mysteryBox, bigCo, mic, COLORS, FONT} from '../../kit/nexlevr-kit.js';
+
+const $ = id => document.getElementById(id);
+const out = $('out'), pen = out.getContext('2d'), form = $('form');
+
+// Add your own friends here: a name, and a function that puts something on the stage.
+const FRIENDS = {
+  'Nobody': null,
+  'YOU': stage => stage.put(shop(), {x: 1.15, z: .1, turn: -.35}),
+  'YOU, grown up': stage => stage.put(shop({floors: 2, horn: true}), {x: 1.2, z: -.3, turn: -.35, size: .8}),
+  'A helper': stage => stage.put(helper(), {x: 1.1, z: .25, turn: -.85, size: 1.75}),
+  'A crowd': stage => [['#FBCC00', '#8A5A3C', .55, .8], ['#DC1411', '#FFE0C2', 1.15, .3], ['#2A63E8', '#C98F66', 1.75, -.3], ['#FF9DB0', '#8A5A3C', 1.5, 1.1]].forEach(([color, skin, x, z]) => stage.put(person({color, skin}), {x, z, turn: -.8, size: 1.5})),
+  'Ideas': stage => { stage.put(idea(), {x: 1.35, y: 1.3, size: .95}).rotation.z = -.18; stage.put(idea(), {x: 1.95, y: .55, size: .5}).rotation.z = -.3; },
+  'The lever': (stage, robot) => stage.put(robot.lever({pull: 20}), {x: 1.15, z: -.2, turn: -.6}),
+  'Mystery box': stage => stage.put(mysteryBox(), {x: 1.05, turn: -.42}),
+  'BIG CO.': stage => stage.put(bigCo(), {x: 1.4, z: -1.6, turn: -.12, size: .58}),
+};
+const POSES = {Wave: 'wave', Cheer: 'cheer', Present: 'present', Welcome: 'welcome', Curious: 'curious', Listen: 'listen', Walk: 'walk', 'Hold a mic': 'reach', Balance: 'balance', Sleepy: 'sleepy', Stand: 'stand'};
+const SKIES = ['yellow', 'sky', 'coral', 'pink', 'violet', 'cream', 'night'], GROUNDS = ['sand', 'green', 'yellow', 'violet', 'coral', 'red', 'none'];
+
+const chips = (box, name, options, dots) => { $(box).innerHTML = options.map((o, i) => `<label ${dots ? `style="--c:${COLORS[o] ?? 'transparent'}" title="${o}"` : ''}><input type="radio" name="${name}" value="${o}" ${i ? '' : 'checked'}><span>${o}</span></label>`).join(''); };
+chips('pose', 'pose', Object.keys(POSES)); chips('friend', 'friend', Object.keys(FRIENDS)); chips('sky', 'sky', SKIES, true); chips('ground', 'ground', GROUNDS, true);
+
+const stage = createStage($('stage'));
+await loadFont();
+const robot = await loadRobot('../../assets/robot.glb', p => { $('note').textContent = `Loading the robot… ${Math.round(p * 100)}%`; });
+const microphone = robot.hold(mic());
+
+/** Break the headline into lines that fit. */
+function wrap(words, width) {
+  return words.split('\n').flatMap(line => line.split(/\s+/).reduce((lines, word) => {
+    const next = lines.length ? `${lines.at(-1)} ${word}`.trim() : word;
+    if (lines.length && pen.measureText(next).width > width) lines.push(word); else lines.splice(-1, 1, next);
+    return lines;
+  }, ['']));
+}
+
+function draw() {
+  const pick = Object.fromEntries(new FormData(form)), [w, h] = pick.size.split('x').map(Number), wide = w > h, friend = FRIENDS[pick.friend];
+  stage.clear().setSize(w, h).setSky(COLORS[pick.sky]).setGround(pick.ground === 'none' ? null : COLORS[pick.ground]);
+  const walking = pick.pose === 'Walk', turned = friend || pick.pose === 'Hold a mic';
+  stage.put(robot.root, {x: friend ? -.8 : 0, turn: walking ? .95 : turned ? (['Wave', 'Cheer', 'Present'].includes(pick.pose) ? .15 : .75) : -.12});
+  robot.pose(POSES[pick.pose]);
+  microphone.visible = pick.pose === 'Hold a mic';
+  friend?.(stage, robot);
+  Object.assign(stage.view, wide ? {height: friend ? 4.3 : 3.6, x: friend ? -1.25 : -1.6, horizon: .2} : {height: h === w ? 5 : h > 1500 ? 8.4 : 6.4, x: friend ? .1 : 0, horizon: h > 1500 ? .2 : .17});
+  stage.render();
+
+  out.width = w; out.height = h;
+  pen.drawImage(stage.renderer.domElement, 0, 0, w, h);
+  const edge = w * (wide ? .05 : .067), room = wide ? w * .4 : w - edge * 2, tall = wide ? h * .7 : h * (h === w ? .3 : .33);
+  let size = wide ? 150 : 148, lines;
+  do { size -= 4; pen.font = `700 ${size}px ${FONT}`; pen.letterSpacing = `${-size * .045}px`; lines = wrap(pick.words.trim(), room); } while (size > 40 && (lines.length * size > tall || lines.some(l => pen.measureText(l).width > room)));
+  pen.fillStyle = pick.sky === 'night' ? COLORS.cream : COLORS.black; pen.textBaseline = 'top';
+  lines.forEach((line, i) => pen.fillText(line, edge, (wide ? (h - lines.length * size) / 2 : edge) + i * size));
+  $('note').textContent = 'Change anything. The picture updates as you go.';
+}
+
+form.addEventListener('input', draw);
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  draw();
+  const link = document.createElement('a');
+  link.download = 'nexlevr-scene.png';
+  link.href = out.toDataURL('image/png');
+  link.click();
+  $('note').textContent = 'Saved as nexlevr-scene.png in your downloads.';
+});
+draw();
+document.documentElement.dataset.ready = 'true';
+</script>
+</body>
+</html>

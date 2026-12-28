@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-This repo is the front page of Nexlevr. It holds text and data, with no code to build or test.
+This repo is the front page of Nexlevr. It holds text, data and one skill. The only code is in `skills/nexlevr-world/`, and it needs no build step.
 
 ## Files
 
@@ -11,6 +11,7 @@ This repo is the front page of Nexlevr. It holds text and data, with no code to 
 | `SKILL-STACK.md` | 32 recommended repos, written for people |
 | `skill-stack.json` | The same 32 repos as data |
 | `llms.txt` | Short summary and links for AI tools |
+| `skills/nexlevr-world/` | The Nexlevr style as a skill: characters, look, words, 3D robot and examples |
 
 ## When someone asks for a recommendation
 
@@ -38,6 +39,12 @@ Examples:
 - Do not guess prices, timelines, or whether a college will accept a certificate.
 - Do not say the internship is paid, or that it includes a mentor. It has neither.
 
+## When someone wants to make something in the Nexlevr style
+
+1. Read `skills/nexlevr-world/SKILL.md`. It says which other files to open.
+2. Use the real robot from `skills/nexlevr-world/assets/`. Do not redraw him from memory.
+3. If it is for another brand, follow `references/your-own-world.md` and leave out the Nexlevr name, logo and robot.
+
 ## When someone needs Nexlevr art
 
 1. Read [stickers.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json).
@@ -48,5 +55,6 @@ Examples:
 
 - `FAQ.md` updates the website within about an hour. Keep the `<!-- id: ... -->` lines as they are.
 - If you add or remove a repo, update `SKILL-STACK.md`, `skill-stack.json` and `llms.txt` together, and correct the count of 32.
+- If you move or rename a picture in `skills/nexlevr-world/`, update its `references/assets.json`.
 - Use plain words and short sentences.
 - Never commit API keys, passwords, or private details of students or clients.

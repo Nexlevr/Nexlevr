@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-This repo is the front page of Nexlevr. It holds text, data and one skill. The only code is in `skills/nexlevr-world/`, and it needs no build step.
+This repo is the front page of Nexlevr. It holds text, data and one skill. The only code is `index.html` and `skills/nexlevr-world/`, and it needs no build step.
 
 ## Files
 
@@ -11,6 +11,7 @@ This repo is the front page of Nexlevr. It holds text, data and one skill. The o
 | `SKILL-STACK.md` | 32 recommended repos, written for people |
 | `skill-stack.json` | The same 32 repos as data |
 | `llms.txt` | Short summary and links for AI tools |
+| `index.html` | Front page of the hosted version. It links to the three 3D pages. `.nojekyll` keeps the hosting simple |
 | `skills/nexlevr-world/` | The Nexlevr style as a skill: characters, look, words, 3D robot and examples |
 
 ## When someone asks for a recommendation

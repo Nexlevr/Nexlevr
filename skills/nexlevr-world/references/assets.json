@@ -323,5 +323,35 @@
       "description": "Stickers and brand art",
       "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/brand-assets.webp"
     }
+  ],
+  "previews": [
+    {
+      "file": "assets/previews/home.jpg",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/previews/home.jpg",
+      "description": "Link preview for the front page",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "assets/previews/find-your-lever.jpg",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/previews/find-your-lever.jpg",
+      "description": "Link preview for Find Your Lever",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "assets/previews/nexlevr-world.jpg",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/previews/nexlevr-world.jpg",
+      "description": "Link preview for the 3D world",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "assets/previews/scene-maker.jpg",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/previews/scene-maker.jpg",
+      "description": "Link preview for the scene maker",
+      "width": 1200,
+      "height": 630
+    }
   ]
 }

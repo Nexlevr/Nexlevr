@@ -271,8 +271,8 @@ let lastY = -1, slow = 0, frames = 0; function frame(dt, y = scrollY) {
 const model = tick => new GLTFLoader().loadAsync('../../assets/robot.glb', e => tick(e.total ? e.loaded / e.total : .5));
 async function start() {
   const bar = $('#bar'), wait = ms => new Promise(r => setTimeout(r, ms));
-  const [file] = await Promise.all([model(p => { bar.style.transform = `scaleX(${p.toFixed(3)})`; }), Promise.race([document.fonts.load(`700 40px "Space Grotesk"`), wait(2500)])]); // To hang real work, replace each frame with a picture: new THREE.TextureLoader().loadAsync('your-picture.webp')
-  shotTex = [[RED, CREAM], [CREAM, INK], [BLUE, CREAM], [INK, CREAM]].map(([bg, fg], i) => paint(1.6, .9, (x, w, h) => { x.fillStyle = bg; x.fillRect(0, 0, w, h); text(x, 'Your work', w / 2, h / 2 - .08, .24, fg); text(x, 'Project ' + (i + 1), w / 2, h / 2 + .18, .11, fg); }, 400));
+  const [file] = await Promise.all([model(p => { bar.style.transform = `scaleX(${p.toFixed(3)})`; }), Promise.race([document.fonts.load(`700 40px "Space Grotesk"`), wait(2500)])]); // The four pictures below hang on the proof wall. Swap the files in wall/ for your own work.
+  shotTex = await Promise.all(['find-your-lever', 'nexlevr-world', 'scene-maker', 'carousel'].map(async n => { const t = await new THREE.TextureLoader().loadAsync(`wall/${n}.webp`); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }));
   const g = file.scene, find = n => g.getObjectByName(n), robot = find('robot'), set = find('set'), kit = {set: []}; const leverM = {lever_base: INK, lever_sign: RED, lever: '#c9c6c0', lever_knob: RED};
   for (const n of ['lever_base', 'lever_sign', 'lever_pull']) { kit[n] = find(n); kit[n].traverse(o => { if (o.isMesh) { o.material = new THREE.MeshPhysicalMaterial({color: leverM[o.name] ?? INK, roughness: o.name === 'lever' ? .25 : .32, metalness: o.name === 'lever' ? 1 : 0, clearcoat: o.name === 'lever_base' ? .3 : 1, clearcoatRoughness: .08}); o.castShadow = o.receiveShadow = true; } }); }
   set.updateWorldMatrix(true, true); set.children.filter(o => !kit[o.name]).forEach(o => kit.set.push(o));

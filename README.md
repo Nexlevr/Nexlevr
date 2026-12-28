@@ -25,6 +25,20 @@ Many businesses know AI matters but don't know where to start, or lack the team 
 
 ---
 
+## Build in the Nexlevr Style
+
+<img align="right" width="190" src="skills/nexlevr-world/assets/scenes/robot-pulling-the-lever.webp" alt="The Nexlevr robot hanging off a big lever">
+
+**[Nexlevr World](skills/nexlevr-world)** is our whole concept as a skill you can clone: the robot, the characters, the look, the words and the 3D code.
+
+- **Make a picture:** pose the robot, type a headline and save it. No code needed.
+- **Use it with AI:** give your assistant [SKILL.md](skills/nexlevr-world/SKILL.md) and ask for a post, poster or page.
+- **Make it yours:** [follow the method](skills/nexlevr-world/references/your-own-world.md) to build a world for your own brand.
+
+<br clear="right">
+
+---
+
 ## Free Internship Program for Students
 
 <img align="right" width="130" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/62-robot-laptop.webp" alt="">

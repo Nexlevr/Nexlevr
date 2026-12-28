@@ -1,0 +1,322 @@
+{
+  "name": "Nexlevr World assets",
+  "updated": "2026-12-28",
+  "how_to_use": "Match the need to 'description'. Use 'file' if you cloned the repo, or 'url' if you did not. Scenes are 1080 x 1350 with clear space at the top for words.",
+  "colors": {
+    "red": "#DC1411",
+    "black": "#13110F",
+    "cream": "#FBEEDA",
+    "white": "#FFFFFF"
+  },
+  "model": {
+    "file": "assets/robot.glb",
+    "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/robot.glb",
+    "description": "The real robot with moving head, arms and hands, plus the lever, anchor and retro computer. glTF binary"
+  },
+  "logos": [
+    {
+      "file": "assets/logo-ink.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/logo-ink.webp",
+      "description": "Brush logo in black, for light backgrounds"
+    },
+    {
+      "file": "assets/logo-cream.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/logo-cream.webp",
+      "description": "Brush logo in cream, for dark backgrounds"
+    }
+  ],
+  "characters": [
+    {
+      "file": "assets/characters/nexlevr-robot.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/characters/nexlevr-robot.webp",
+      "id": "nexlevr-robot",
+      "description": "The robot, full body, on yellow",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "file": "assets/characters/you-shop.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/characters/you-shop.webp",
+      "id": "you-shop",
+      "description": "YOU, the tiny grey shop, before any help",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "file": "assets/characters/big-co.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/characters/big-co.webp",
+      "id": "big-co",
+      "description": "BIG CO., the black tower",
+      "width": 640,
+      "height": 800
+    },
+    {
+      "file": "assets/characters/janeesh-and-robot.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/characters/janeesh-and-robot.webp",
+      "id": "janeesh-and-robot",
+      "description": "Drawing of Janeesh and the robot back to back. Only for work about Nexlevr",
+      "width": 640,
+      "height": 800
+    }
+  ],
+  "scenes": [
+    {
+      "file": "assets/scenes/robot-hello.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-hello.webp",
+      "id": "robot-hello",
+      "description": "Robot close up, waving, no ground",
+      "sky": "#FBCC00",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-presenting.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-presenting.webp",
+      "id": "robot-presenting",
+      "description": "Robot at the bottom right, pointing at empty space. Good for charts and lists",
+      "sky": "#FFF4E2",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-and-helper.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-and-helper.webp",
+      "id": "robot-and-helper",
+      "description": "Robot talking to a small helper",
+      "sky": "#8ED0F2",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-balancing.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-balancing.webp",
+      "id": "robot-balancing",
+      "description": "Robot balancing two blocks that say I'm right and What if not?",
+      "sky": "#FF9F66",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-walking.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-walking.webp",
+      "id": "robot-walking",
+      "description": "Robot walking past light bulbs",
+      "sky": "#FF9DB0",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-listening.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-listening.webp",
+      "id": "robot-listening",
+      "description": "Robot listening to a circle of people",
+      "sky": "#93A4EE",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-mystery-box.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-mystery-box.webp",
+      "id": "robot-mystery-box",
+      "description": "Robot looking into a glowing box at night. Use cream text",
+      "sky": "#0B1230",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-sharing-the-mic.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-sharing-the-mic.webp",
+      "id": "robot-sharing-the-mic",
+      "description": "Robot handing the microphone to the smallest person",
+      "sky": "#F6B7A9",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/robot-pulling-the-lever.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/robot-pulling-the-lever.webp",
+      "id": "robot-pulling-the-lever",
+      "description": "Robot hanging off the big lever",
+      "sky": "#FBCC00",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "file": "assets/scenes/planet.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/assets/scenes/planet.webp",
+      "id": "planet",
+      "description": "The whole planet with the robot's face, rising from the bottom",
+      "sky": "#F2A57C",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "examples": [
+    {
+      "folder": "examples/scene-maker/",
+      "description": "Pose the robot, type a headline, save a picture. No code needed"
+    },
+    {
+      "folder": "examples/world/",
+      "description": "The whole planet you can walk around"
+    },
+    {
+      "file": "examples/carousel/6-human-skills.pdf",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/examples/carousel/6-human-skills.pdf",
+      "description": "A finished 10-slide LinkedIn carousel in this style"
+    }
+  ],
+  "stickers": {
+    "index": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json",
+    "gallery": "https://github.com/Nexlevr/Nexlevr-Assets",
+    "count": 95,
+    "note": "Transparent WebP. Each one has a description and a link. The robot ones are listed here.",
+    "robot": [
+      {
+        "id": "01-back-to-back",
+        "description": "Comic Janeesh and the robot standing back to back",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/01-back-to-back.webp"
+      },
+      {
+        "id": "03-fist-bump",
+        "description": "Comic Janeesh and the robot bumping fists",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/03-fist-bump.webp"
+      },
+      {
+        "id": "04-robot-snap",
+        "description": "Robot smiling and making an OK sign",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/04-robot-snap.webp"
+      },
+      {
+        "id": "06-robot-standing",
+        "description": "Robot standing, front view",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/06-robot-standing.webp"
+      },
+      {
+        "id": "50-robot-power-up",
+        "description": "Robot powering up",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/50-robot-power-up.webp"
+      },
+      {
+        "id": "56-duo-scooter",
+        "description": "Comic Janeesh and the robot riding a red scooter",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/56-duo-scooter.webp"
+      },
+      {
+        "id": "57-duo-high-five",
+        "description": "Comic Janeesh and the robot jumping for a high five",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/57-duo-high-five.webp"
+      },
+      {
+        "id": "58-duo-selfie",
+        "description": "Comic Janeesh and the robot taking a selfie",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/58-duo-selfie.webp"
+      },
+      {
+        "id": "59-duo-shoulder-ride",
+        "description": "Comic Janeesh riding on the robot's shoulders",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/59-duo-shoulder-ride.webp"
+      },
+      {
+        "id": "60-robot-rocket-ride",
+        "description": "Robot riding a red rocket",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/60-robot-rocket-ride.webp"
+      },
+      {
+        "id": "61-robot-gym",
+        "description": "Robot lifting a barbell",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/61-robot-gym.webp"
+      },
+      {
+        "id": "62-robot-laptop",
+        "description": "Robot sitting with a laptop",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/62-robot-laptop.webp"
+      },
+      {
+        "id": "63-robot-sleep",
+        "description": "Robot asleep hugging a pillow",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/63-robot-sleep.webp"
+      },
+      {
+        "id": "64-robot-dance",
+        "description": "Robot dancing",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/64-robot-dance.webp"
+      },
+      {
+        "id": "71-robot-hi",
+        "description": "Robot waving hello",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/71-robot-hi.webp"
+      },
+      {
+        "id": "72-robot-love",
+        "description": "Robot holding a red heart",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/72-robot-love.webp"
+      },
+      {
+        "id": "73-robot-angry",
+        "description": "Angry robot",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/73-robot-angry.webp"
+      },
+      {
+        "id": "74-robot-shocked",
+        "description": "Shocked robot",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/74-robot-shocked.webp"
+      },
+      {
+        "id": "75-robot-thumbs-up",
+        "description": "Robot giving a thumbs up",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/75-robot-thumbs-up.webp"
+      },
+      {
+        "id": "76-robot-coffee",
+        "description": "Robot drinking coffee",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/76-robot-coffee.webp"
+      },
+      {
+        "id": "77-robot-cool",
+        "description": "Robot in sunglasses with arms crossed",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/77-robot-cool.webp"
+      },
+      {
+        "id": "88-duo-chess",
+        "description": "Comic Janeesh and the robot playing chess",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/88-duo-chess.webp"
+      },
+      {
+        "id": "89-duo-robot-works-i-nap",
+        "description": "Robot works on a laptop while comic Janeesh naps",
+        "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/89-duo-robot-works-i-nap.webp"
+      }
+    ]
+  },
+  "banners": [
+    {
+      "description": "We are your leverage. Main Nexlevr banner",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/nexlevr.webp"
+    },
+    {
+      "description": "The Skill Stack",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/skill-stack.webp"
+    },
+    {
+      "description": "Internship tasks",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp"
+    },
+    {
+      "description": "PDF library",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/tasks-pdf.webp"
+    },
+    {
+      "description": "Intern directory",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/intern-directory.webp"
+    },
+    {
+      "description": "AI marketing tasks",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/ai-marketing-tasks.webp"
+    },
+    {
+      "description": "Stickers and brand art",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/brand-assets.webp"
+    }
+  ]
+}

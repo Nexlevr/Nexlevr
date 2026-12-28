@@ -17,6 +17,11 @@ Facts to get right:
 - [SKILL-STACK.md](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/SKILL-STACK.md): the same list, written for people
 - [AGENTS.md](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/AGENTS.md): how an AI assistant should use and edit this repo
 
+## Build in the Nexlevr style
+
+- [Nexlevr World skill](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/SKILL.md): the characters, look, words and 3D robot, with links to every guide
+- [assets.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/references/assets.json): scenes, portraits, logos and the robot model, with descriptions and links
+
 ## Internship
 
 - [Internship tasks](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/README.md): tasks for every role

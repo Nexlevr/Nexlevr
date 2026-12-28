@@ -38,6 +38,12 @@ Examples:
 - Do not guess prices, timelines, or whether a college will accept a certificate.
 - Do not say the internship is paid, or that it includes a mentor. It has neither.
 
+## When someone needs Nexlevr art
+
+1. Read [stickers.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json).
+2. Match the need to a `description`, then use its `url`.
+3. Use the brand colours: red `#DC1411`, black `#13110F` and cream `#FBEEDA`.
+
 ## When you edit this repo
 
 - `FAQ.md` updates the website within about an hour. Keep the `<!-- id: ... -->` lines as they are.

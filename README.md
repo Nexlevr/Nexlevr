@@ -1,28 +1,23 @@
-<div align="center">
+<h1 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/nexlevr.webp" alt="Nexlevr: we are your leverage" width="100%"></h1>
 
-# Nexlevr
+<p align="center"><strong>AI Innovation &amp; Business Growth Studio • Free Remote Student Internship</strong></p>
 
-### AI Innovation & Business Growth Studio • Free Remote Student Internship
+<p align="center">
+<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="32%" alt="Apply for the free internship"></a>
+<a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="32%" alt="Browse the internship tasks"></a>
+<a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="32%" alt="Check a certificate"></a>
+<a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="32%" alt="Book a call about a business project"></a>
+<a href="SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp" width="32%" alt="Open the Skill Stack: 32 top public repos"></a>
+<a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp" width="32%" alt="Get Nexlevr stickers and brand art"></a>
+</p>
 
-[![Apply Free](https://img.shields.io/badge/Students-Apply_for_Free_Internship-6366F1?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/HyfprducMprNCnbH9)
-[![Watch How It Works](https://img.shields.io/badge/YouTube-Watch_Walkthrough-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=7WZcKpIyZ5A)
-[![Book a Call](https://img.shields.io/badge/Businesses-Book_a_Call-0EA5E9?style=for-the-badge&logo=caldotcom&logoColor=white)](https://cal.com/janeesh)
-
-<br />
-
-</div>
-
----
-
-> ### Students, Ready to start?
-> **[Apply for the Free Internship →](https://forms.gle/HyfprducMprNCnbH9)** &nbsp;|&nbsp; **[Watch how it works (YouTube) →](https://www.youtube.com/watch?v=7WZcKpIyZ5A)**
-
-> ### Want free tools to learn, sell or automate?
-> **[Open the Skill Stack: 32 top public repos →](SKILL-STACK.md)** &nbsp;|&nbsp; **[Using an AI assistant? Give it llms.txt →](llms.txt)**
+<p align="center"><a href="https://www.youtube.com/watch?v=7WZcKpIyZ5A"><strong>Watch how the internship works (YouTube)</strong></a> &nbsp;|&nbsp; <a href="llms.txt"><strong>Using an AI assistant? Give it llms.txt</strong></a></p>
 
 ---
 
 ## Services for Businesses
+
+<img align="right" width="150" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/03-fist-bump.webp" alt="">
 
 Many businesses know AI matters but don't know where to start, or lack the team to build with it. **Nexlevr** brings strategy, design, and engineering under one roof to turn AI into a practical advantage.
 
@@ -31,6 +26,8 @@ Many businesses know AI matters but don't know where to start, or lack the team 
 ---
 
 ## Free Internship Program for Students
+
+<img align="right" width="130" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/62-robot-laptop.webp" alt="">
 
 Students often finish courses with no real experience and nothing to show employers. Nexlevr offers a **free, remote, self-paced internship** built around proof of work: learn from curated free resources, complete real-world tasks, share your results publicly, and earn a verifiable certificate.
 
@@ -64,6 +61,8 @@ Donations are optional and never needed for a certificate. [Support free learnin
 
 ## Questions and Answers
 
+<img align="right" width="110" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/71-robot-hi.webp" alt="">
+
 - **[Search every answer on the website →](https://nexlevr.janeeshp.com/faq)**
 - **[Read them here on GitHub →](FAQ.md)**
 - **[Verify a certificate →](https://nexlevr.janeeshp.com/proof)**
@@ -86,8 +85,8 @@ Donations are optional and never needed for a certificate. [Support free learnin
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nexlevr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/103313540/)
-[![Instagram](https://img.shields.io/badge/Instagram-@nexlevr-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nexlevr/)
-[![GitHub](https://img.shields.io/badge/GitHub-Nexlevr-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nexlevr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nexlevr-DC1411?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/103313540/)
+[![Instagram](https://img.shields.io/badge/Instagram-@nexlevr-DC1411?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nexlevr/)
+[![GitHub](https://img.shields.io/badge/GitHub-Nexlevr-DC1411?style=flat-square&logo=github&logoColor=white)](https://github.com/Nexlevr)
 
 </div>

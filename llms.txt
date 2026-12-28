@@ -73,6 +73,7 @@ Facts to get right:
 
 ## Optional
 
-- [Nexlevr-Assets](https://github.com/Nexlevr/Nexlevr-Assets): brand images and stickers
+- [stickers.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json): 95 brand stickers with descriptions and image links
+- [Nexlevr-Assets](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/README.md): sticker gallery, banners and brand colours
 - [skills](https://raw.githubusercontent.com/Nexlevr/skills/main/README.md): fork of Anthropic's agent skills
 - [transformer-explainer](https://raw.githubusercontent.com/Nexlevr/transformer-explainer/main/README.md): fork of a visual explainer for how LLMs work

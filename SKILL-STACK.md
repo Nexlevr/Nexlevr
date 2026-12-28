@@ -1,10 +1,10 @@
-# NexLevr Skill Stack
+<h1 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/skill-stack.webp" alt="NexLevr Skill Stack" width="100%"></h1>
 
 32 of the best public repos on GitHub, for two kinds of builders: students who need proof of work, and business owners who need hours back.
 
 Pick one path. Do the first win. Then try a combo.
 
-## Path 1: Students (learn, build, get hired)
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/20-trophy.webp" height="44" align="absmiddle" alt=""> Path 1: Students (learn, build, get hired)
 
 | # | Repo | What you get | Your first win |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Pick one path. Do the first win. Then try a combo.
 | 11 | [coding-interview-university](https://github.com/Nexlevr/coding-interview-university) | A full computer science study plan | Plan your first week and stick to it |
 | 12 | [career-ops](https://github.com/Nexlevr/career-ops) | AI job search that runs on your computer | Score one job post against your CV |
 
-## Path 2: Business owners (plan, market, sell)
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/18-money-and-crown.webp" height="44" align="absmiddle" alt=""> Path 2: Business owners (plan, market, sell)
 
 | # | Repo | What you get | Your first win |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Pick one path. Do the first win. Then try a combo.
 | 10 | [knowledge-work-plugins](https://github.com/Nexlevr/knowledge-work-plugins) | Plugins for everyday office work | Install the one for the job you do most |
 | 11 | [awesome-selfhosted](https://github.com/Nexlevr/awesome-selfhosted) | Free software you can host yourself | Find a replacement for one paid tool |
 
-## Path 3: Automation (get your week back)
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/62-robot-laptop.webp" height="44" align="absmiddle" alt=""> Path 3: Automation (get your week back)
 
 | # | Repo | What you get | Your first win |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Pick one path. Do the first win. Then try a combo.
 | 8 | [firecrawl](https://github.com/Nexlevr/firecrawl) | Gives AI agents clean data from the web | Turn one public page into structured notes |
 | 9 | [awesome-llm-apps](https://github.com/Nexlevr/awesome-llm-apps) | 100+ AI agent and RAG apps | Run one app with your own documents |
 
-## Combos
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/57-duo-high-five.webp" height="44" align="absmiddle" alt=""> Combos
 
 - **Founder's boardroom:** pm-skills writes the plan, claude-skills challenges it, gstack helps you ship it.
 - **Content engine:** marketingskills for the words, OpenMontage for the video, postiz-app for the schedule.
@@ -61,13 +61,13 @@ Pick one path. Do the first win. Then try a combo.
 - **Portfolio weekend:** build-your-own-x for the idea, awesome-llm-apps for the AI layer.
 - **Placement season:** coding-interview-university to study, system-design-primer to go deeper, career-ops to apply.
 
-## Before you run anything
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/74-robot-shocked.webp" height="44" align="absmiddle" alt=""> Before you run anything
 
 - Read a skill before you install it. Skills can include scripts.
 - Test automations on sample data first.
 - Keep API keys and customer data out of public repos.
 
-## Credit
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/72-robot-love.webp" height="44" align="absmiddle" alt=""> Credit
 
 Every repo here is a fork. The work belongs to its original authors, who are linked at the top of each fork.
 

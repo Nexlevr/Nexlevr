@@ -178,6 +178,7 @@ $('again').onclick = () => { state = blank(); $('name').value = ''; drawJobs(); 
 $('shot').onclick = async () => {
   const name = clean(state.name), job = JOBS[ranked()[0]], img = $('card').querySelector('img');
   img.src = await scene.card({headline: `${name || 'I'} ${name ? 'is' : 'am'} handing over ${job.the}.`, line: 'What’s on your roof?'});
+  $('save').href = img.src;
   img.alt = `The shop${name ? ` called ${name}` : ''} with the Nexlevr robot. ${name || 'I'} ${name ? 'is' : 'am'} handing over ${job.the}.`;
   $('card').hidden = false;
   $('card').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center'});

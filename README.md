@@ -3,12 +3,12 @@
 <p align="center"><strong>AI Innovation &amp; Business Growth Studio • Free Remote Student Internship</strong></p>
 
 <p align="center">
-<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="32%" alt="Apply for the free internship"></a>
-<a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="32%" alt="Browse the internship tasks"></a>
-<a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="32%" alt="Check a certificate"></a>
-<a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="32%" alt="Book a call about a business project"></a>
-<a href="SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp" width="32%" alt="Open the Skill Stack: 32 top public repos"></a>
-<a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp" width="32%" alt="Get Nexlevr stickers and brand art"></a>
+<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
+<a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Browse the internship tasks"></a>
+<a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
+<a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="270" alt="Book a call about a business project"></a>
+<a href="SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp" width="270" alt="Open the Skill Stack: 32 top public repos"></a>
+<a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp" width="270" alt="Get Nexlevr stickers and brand art"></a>
 </p>
 
 <p align="center"><a href="https://www.youtube.com/watch?v=7WZcKpIyZ5A"><strong>Watch how the internship works (YouTube)</strong></a> &nbsp;|&nbsp; <a href="llms.txt"><strong>Using an AI assistant? Give it llms.txt</strong></a></p>

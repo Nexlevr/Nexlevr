@@ -34,6 +34,7 @@ Not clear which? Ask one short question.
 | Facts, services, contacts | `references/facts.md` |
 | 3D: pose the robot, build props, take pictures | `references/build-in-3d.md` |
 | Make a new brand world with this method | `references/your-own-world.md` |
+| Make a tool or page people can use | `examples/find-your-lever/`, a finished one to start from |
 | Every picture, model and sticker, with links | `references/assets.json` |
 
 ## The fast way to make a picture

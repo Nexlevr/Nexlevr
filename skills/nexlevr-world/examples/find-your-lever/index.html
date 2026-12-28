@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find your lever</title>
+<meta name="description" content="What's eating your week? Pile it on the roof, pull the lever and see what to hand over first.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#13110f;--cream:#fbeeda;--red:#dc1411;--soft:#5c5248;--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.5 "Space Grotesk",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:700;letter-spacing:-.045em;line-height:1.02;text-wrap:balance;outline:0}
+h1{font-size:clamp(44px,6.4vw,84px)}h2{font-size:clamp(32px,3.9vw,52px)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:10px}h1:focus-visible,h2:focus-visible{outline:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border:0;border-radius:99px;background:var(--red);color:#fff;font-weight:700;font-size:18px;text-decoration:none;transition:transform .15s}
+.btn:disabled{background:#d9cbb5;color:#6d6153;cursor:not-allowed}
+.btn.alt{background:var(--ink);color:var(--cream)}
+.text{min-height:44px;padding:0 4px;border:0;background:none;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+@media(hover:hover){.btn:not(:disabled):hover{transform:translateY(-2px) rotate(-1deg)}}.btn:not(:disabled):active{transform:scale(.96)}
+.help{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#app{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);min-height:100%}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#8ed0f2}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .5s}
+.on #stage canvas{opacity:1}
+.flat #stage{background:#fbcc00 url(../../assets/scenes/robot-pulling-the-lever.webp) 50% 78%/cover}.flat canvas,.flat #wait{display:none!important}
+#logo{position:absolute;z-index:2;left:var(--pad);top:22px;width:88px}#logo img{display:block;width:100%}
+#wait{position:absolute;left:0;right:0;bottom:18%;text-align:center;font-weight:700}
+.on #wait{display:none}
+#load{position:absolute;z-index:2;right:var(--pad);top:20px;text-align:right;font-weight:700;letter-spacing:-.045em;line-height:1;pointer-events:none}
+#load b{display:block;font-size:clamp(48px,7.6vw,112px);font-variant-numeric:tabular-nums}#load span{font-size:clamp(18px,2vw,28px);letter-spacing:-.02em}
+@media(max-width:820px){
+  #app{display:block}
+  #stage{position:relative;height:43vh;height:43svh;min-height:270px}
+  #logo{top:14px;width:66px}#stage:has(#load:not([hidden])) #logo{visibility:hidden}
+  #load{top:12px}#load b{font-size:46px}#load span{font-size:16px}
+}
+</style>
+<div id="app">
+<div id="stage">
+  <a id="logo" href="https://nexlevr.janeeshp.com" target="_blank" rel="noopener"><img src="../../assets/logo-ink.webp" alt="Nexlevr" width="88" height="64"></a>
+  <p id="load" aria-hidden="true" hidden><b>0</b><span>hours a week on your roof</span></p>
+  <p id="wait">The robot is on his way. <span>0%</span></p>
+  <canvas id="view" role="img" aria-label="A tiny shop with your name on the sign, next to the red Nexlevr robot"></canvas>
+</div>
+
+<style>
+main{position:relative;display:flex;flex-direction:column;padding:28px var(--pad) 24px;background:var(--cream)}
+main section{margin:auto 0;padding:16px 0;display:grid;gap:22px;justify-items:start;max-width:620px}
+#top{display:flex;align-items:center;gap:14px;min-height:44px}
+#dots{display:flex;gap:7px;margin-left:auto}#dots i{width:28px;height:7px;border-radius:9px;background:#e2d2b8}#dots i.on{background:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.45;max-width:30em}
+.foot{font-size:14px;color:var(--soft)}
+#name{width:100%;min-height:68px;padding:0 20px;border:3px solid var(--ink);border-radius:18px;background:#fff;font-size:26px;font-weight:700;letter-spacing:-.02em}
+#name::placeholder{color:#8b8073}
+.picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+.picks button,.picks label{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 16px;border:2.5px solid var(--ink);border-radius:18px;background:#fff;font-weight:700;line-height:1.2;text-align:left;cursor:pointer;transition:transform .12s}
+.picks :is(button,label):active{transform:scale(.97)}
+.picks input{appearance:none;flex:none;width:24px;height:24px;margin:0;border:2.5px solid var(--ink);border-radius:7px;background:#fff}
+.picks input:checked{background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l5 5 9-11'/%3E%3C/svg%3E") 50%/18px no-repeat;border-color:var(--cream)}
+.picks label:has(:checked){background:var(--ink);color:var(--cream)}
+.picks label:has(:disabled){opacity:.45;cursor:not-allowed}.picks label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:3px}.picks input:focus-visible{outline:0}
+#sliders{display:grid;gap:20px;width:100%}
+#sliders label{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-weight:700;font-size:19px}
+#sliders input{grid-column:1/-1;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer}
+#sliders input::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:linear-gradient(90deg,var(--ink) var(--v),#e2d2b8 var(--v))}
+#sliders input::-moz-range-track{height:12px;border-radius:9px;background:linear-gradient(90deg,var(--ink) var(--v),#e2d2b8 var(--v))}
+#sliders input::-webkit-slider-thumb{appearance:none;width:36px;height:36px;margin-top:-12px;border:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,#ff8a80 0 9%,var(--red) 24%)}
+#sliders input::-moz-range-thumb{width:36px;height:36px;border:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,#ff8a80 0 9%,var(--red) 24%)}
+#pull{min-height:68px;padding:0 36px;font-size:22px}
+#plan{display:grid;width:100%;border-top:3px solid var(--ink)}
+#plan div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:2px 18px;padding:11px 0;line-height:1.4;border-bottom:2px solid #dfcfb4}
+#plan dt{font-weight:700}
+#plan div.free{grid-template-columns:1fr;margin-top:12px;padding:15px 20px;border:0;border-radius:20px;background:#fbcc00}
+#card{display:grid;gap:10px;width:100%;justify-items:start}#card img{width:min(100%,320px);border-radius:18px;-webkit-touch-callout:default}
+@media(max-width:820px){main{padding-top:10px}main section{margin:0;padding:14px 0 26px;gap:18px}}
+@media(max-width:480px){#plan div{grid-template-columns:1fr}.btn{width:100%}.picks{gap:8px}.picks :is(button,label){padding:8px 12px;min-height:58px;font-size:16px;gap:9px}#dots i{width:20px}}
+</style>
+<main>
+  <div id="top"><button class="text" id="back" type="button" hidden>Back</button><div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+
+  <section data-step="hello">
+    <h1 tabindex="-1">Find your lever</h1>
+    <p class="lead">You have the ideas. The small jobs have your week. Pile them on the roof, pull the lever, and see which one to hand over first.</p>
+    <button class="btn" type="button" data-next>Start</button>
+    <p class="help">Takes about a minute. Nothing is sent unless you send it.</p>
+  </section>
+
+  <section data-step="name" hidden>
+    <h2 tabindex="-1">What's your business called?</h2>
+    <form id="nameForm" style="display:grid;gap:22px;width:100%;justify-items:start">
+      <input id="name" name="business" maxlength="16" autocomplete="organization" aria-label="Your business name" placeholder="Name on the sign">
+      <div class="row"><button class="btn" type="submit">That's us</button><button class="text" type="button" id="skip">Skip, just call me YOU</button></div>
+    </form>
+  </section>
+
+  <section data-step="kind" hidden>
+    <h2 tabindex="-1">What do you run?</h2>
+    <div class="picks" id="kinds"></div>
+  </section>
+
+  <section data-step="picks" hidden>
+    <h2 tabindex="-1">What eats your week?</h2>
+    <p class="lead">Pick up to three. Mind the roof.</p>
+    <fieldset class="picks" id="jobs" aria-label="Jobs that eat your week, up to three"></fieldset>
+    <button class="btn" type="button" id="toHours" disabled>Next</button>
+  </section>
+
+  <section data-step="hours" hidden>
+    <h2 tabindex="-1">How heavy is each one?</h2>
+    <p class="lead">Hours in a normal week. A rough guess is fine.</p>
+    <div id="sliders"></div>
+    <button class="btn" type="button" id="pull">Pull the lever</button>
+  </section>
+
+  <section data-step="plan" hidden>
+    <h2 tabindex="-1" id="first"></h2>
+    <p class="lead" id="sum"></p>
+    <dl id="plan">
+      <div><dt>What the lever does</dt><dd id="does"></dd></div>
+      <div><dt>What stays with you</dt><dd id="stays"></dd></div>
+      <div id="nextRow"><dt>Next in line</dt><dd id="next"></dd></div>
+      <div class="free"><dt>Try this today, free</dt><dd id="today"></dd></div>
+    </dl>
+    <div class="row"><a class="btn" id="send" target="_blank" rel="noopener">Ask Nexlevr about this</a><button class="btn alt" type="button" id="shot">Make a picture to share</button></div>
+    <p class="help">The red button opens WhatsApp with your answers written out. You decide whether to send it. No WhatsApp? Write to <a href="mailto:nexlevr@janeeshp.com">nexlevr@janeeshp.com</a>.</p>
+    <div id="card" hidden><img alt=""><p class="help">Press and hold the picture to save it. On a computer, right-click it.</p></div>
+    <div class="row"><button class="text" type="button" id="edit">Change the hours</button><button class="text" type="button" id="again">Start again</button><a id="more" target="_blank" rel="noopener" style="font-weight:700"></a></div>
+    <p class="foot">Based only on the hours you gave: 52 weeks a year, 8 hours a working day. How much can be handed over depends on your business, so we'd look at that together first.</p>
+  </section>
+
+  <p class="foot" style="margin-top:auto">Made by <a href="https://nexlevr.janeeshp.com" target="_blank" rel="noopener">Nexlevr</a>, a digital marketing, design and AI strategy studio.</p>
+  <p id="live" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+</main>
+</div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module" src="flow.js"></script>
+</body>
+</html>

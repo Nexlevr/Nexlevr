@@ -41,7 +41,7 @@ Not clear which? Ask one short question.
 
 1. **Need a ready picture?** Look in `references/assets.json`. There are ten clean 3D scenes with room for a headline, four character portraits, and 95 stickers.
 2. **Need a new pose or scene?** Use `kit/nexlevr-kit.js`. Load the real robot. Never redraw him from memory.
-3. **No code wanted?** Open `examples/scene-maker/`. Pick a pose, a friend and a sky, type a headline, save the picture.
+3. **No code wanted?** Open the [scene maker](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/scene-maker/), also in `examples/scene-maker/`. Pick a pose, a friend and a sky, type a headline, save the picture.
 
 ## Rules that never bend
 

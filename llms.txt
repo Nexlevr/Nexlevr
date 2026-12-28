@@ -19,6 +19,9 @@ Facts to get right:
 
 ## Build in the Nexlevr style
 
+- [Find Your Lever](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/find-your-lever/): a free one-minute tool that shows business owners which job to hand over first
+- [Nexlevr World, live](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/world/): the 3D planet you can walk around
+- [Scene maker](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/scene-maker/): pose the robot, add a headline, save the picture
 - [Nexlevr World skill](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/SKILL.md): the characters, look, words and 3D robot, with links to every guide
 - [assets.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/references/assets.json): scenes, portraits, logos and the robot model, with descriptions and links
 

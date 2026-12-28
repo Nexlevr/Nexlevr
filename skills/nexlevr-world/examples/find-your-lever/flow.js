@@ -167,7 +167,8 @@ $('pull').onclick = async () => {
   const button = $('pull'), first = JOBS[ranked()[0]];
   button.disabled = $('back').hidden = $('load').hidden = true;
   document.querySelectorAll('#sliders input').forEach(input => { input.disabled = true; });
-  await scene?.pull(ranked()[0]);
+  // The answer never waits long for the show, even on a slow phone.
+  await Promise.race([scene?.pull(ranked()[0]), new Promise(done => setTimeout(done, 5000))]);
   button.disabled = false;
   show('plan');
   $('live').textContent = `The lever is pulled. ${first.box} came off the roof.`;

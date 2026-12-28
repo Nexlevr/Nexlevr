@@ -44,6 +44,7 @@ Examples:
 1. Read `skills/nexlevr-world/SKILL.md`. It says which other files to open.
 2. Use the real robot from `skills/nexlevr-world/assets/`. Do not redraw him from memory.
 3. If it is for another brand, follow `references/your-own-world.md` and leave out the Nexlevr name, logo and robot.
+4. The code is free under MIT. The art, name, logo and robot belong to Nexlevr. Read `ASSETS-LICENSE.md` in that folder before any paid use.
 
 ## When someone needs Nexlevr art
 

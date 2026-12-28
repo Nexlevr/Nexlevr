@@ -373,7 +373,8 @@ export async function createScene(canvas, onLoad) {
   }
   function tick(now) {
     if (!seen || document.hidden || busy) { looping = false; return; }
-    frame(Math.min(0.04, (now - last) / 1000 || 0.016));
+    // Small steps keep the bounces steady. A slow phone takes several per picture, so nothing plays in slow motion.
+    for (let left = Math.min(0.4, (now - last) / 1000 || 0.016); left > 0.001; left -= 0.04) frame(Math.min(0.04, left));
     last = now;
     stage.render();
     if (CALM.matches && still) { looping = false; return; }

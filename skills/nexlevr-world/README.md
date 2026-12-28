@@ -27,7 +27,7 @@ Then ask for what you want: "Make a Nexlevr carousel about saying no to clients.
 
 **Use it with any other AI tool.** Open the cloned folder and say: "Read `skills/nexlevr-world/SKILL.md` first, then make me a poster."
 
-**No AI, no code.** Start a local server and open the scene maker:
+**No AI, no code.** [Open the scene maker](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/scene-maker/) in your browser. To run your own copy, start a local server:
 
 ```bash
 cd Nexlevr/skills/nexlevr-world
@@ -36,9 +36,9 @@ npx serve .          # or: python3 -m http.server 3000
 
 | Open | What it does |
 |---|---|
-| `/examples/scene-maker/` | Pick a pose, a friend and a sky. Type a headline. Save the picture |
-| `/examples/world/` | Walk around the whole planet and pull the lever |
-| `/examples/find-your-lever/` | Pile a week's work on your shop's roof, pull the lever and see what to hand over first |
+| [`/examples/scene-maker/`](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/scene-maker/) | Pick a pose, a friend and a sky. Type a headline. Save the picture |
+| [`/examples/world/`](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/world/) | Walk around the whole planet and pull the lever |
+| [`/examples/find-your-lever/`](https://nexlevr.github.io/Nexlevr/skills/nexlevr-world/examples/find-your-lever/) | Pile a week's work on your shop's roof, pull the lever and see what to hand over first |
 
 ## What's inside
 

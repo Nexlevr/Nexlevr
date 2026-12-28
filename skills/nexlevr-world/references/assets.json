@@ -162,6 +162,10 @@
       "description": "The whole planet you can walk around"
     },
     {
+      "folder": "examples/find-your-lever/",
+      "description": "A one-minute tool for business owners: pile up the work, pull the lever, see what to hand over first"
+    },
+    {
       "file": "examples/carousel/6-human-skills.pdf",
       "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skills/nexlevr-world/examples/carousel/6-human-skills.pdf",
       "description": "A finished 10-slide LinkedIn carousel in this style"

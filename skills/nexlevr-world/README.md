@@ -38,6 +38,7 @@ npx serve .          # or: python3 -m http.server 3000
 |---|---|
 | `/examples/scene-maker/` | Pick a pose, a friend and a sky. Type a headline. Save the picture |
 | `/examples/world/` | Walk around the whole planet and pull the lever |
+| `/examples/find-your-lever/` | Pile a week's work on your shop's roof, pull the lever and see what to hand over first |
 
 ## What's inside
 
@@ -47,7 +48,7 @@ npx serve .          # or: python3 -m http.server 3000
 | `references/` | Characters, world, look, voice, facts, 3D guide, and how to build your own world |
 | `assets/` | The robot model, logos, four portraits and ten clean scenes |
 | `kit/` | One file of code that poses the robot and builds toy props |
-| `examples/` | Scene maker, the full planet, and a finished carousel |
+| `examples/` | Scene maker, the full planet, Find Your Lever, and a finished carousel |
 
 Looking for stickers? There are 95 in [Nexlevr-Assets](https://github.com/Nexlevr/Nexlevr-Assets).
 

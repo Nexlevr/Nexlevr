@@ -7,7 +7,7 @@ cd skills/nexlevr-world
 npx serve .          # or: python3 -m http.server 3000
 ```
 
-Then open `/examples/scene-maker/` or `/examples/world/`.
+Then open `/examples/scene-maker/`, `/examples/world/` or `/examples/find-your-lever/`.
 
 ## Smallest page that works
 

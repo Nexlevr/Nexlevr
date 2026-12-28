@@ -26,6 +26,7 @@ Nexlevr World is one use of a method that works for any brand. Keep the method. 
 
 - `kit/nexlevr-kit.js` has the stage, the light and the `toy()` builder. `toy()` makes any rounded prop, so you can build your own hero and helper in a few lines.
 - `examples/world/world.js` has the whole planet. Change `STOPS` for your skies, then rewrite the functions `nexus` to `proof`, one per place.
+- `examples/find-your-lever/` turns the story into a tool people can use. Change the questions and plans in `flow.js`, and put in your own phone number.
 - Replace `loadRobot` with your own model, or build a character from `toy()` shapes.
 
 ```js

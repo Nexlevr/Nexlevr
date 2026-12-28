@@ -55,6 +55,11 @@ Looking for stickers? There are 95 in [Nexlevr-Assets](https://github.com/Nexlev
 
 Please do. [Build your own brand world](references/your-own-world.md) shows what to keep and what to change. The Nexlevr name, logo, robot and Janeesh's face stand for Nexlevr, so swap those for your own.
 
+## License
+
+- **Code and guides:** free for anyone to use, change and sell, under the [MIT License](LICENSE).
+- **Robot, logos, pictures, the Nexlevr name and Janeesh's face:** these belong to Nexlevr. You can learn with them and share what you make for free, with credit. Ask first for anything paid or for another brand. [Read the asset rights](ASSETS-LICENSE.md).
+
 Built with [three.js](https://github.com/mrdoob/three.js) and the [Space Grotesk](https://github.com/floriankarsten/space-grotesk) typeface.
 
 Made something? Tag **@nexlevr**. We'd love to see it.

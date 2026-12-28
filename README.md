@@ -34,6 +34,7 @@ Many businesses know AI matters but don't know where to start, or lack the team 
 - **Make a picture:** pose the robot, type a headline and save it. No code needed.
 - **Use it with AI:** give your assistant [SKILL.md](skills/nexlevr-world/SKILL.md) and ask for a post, poster or page.
 - **Make it yours:** [follow the method](skills/nexlevr-world/references/your-own-world.md) to build a world for your own brand.
+- **Free to use:** the code and guides are open to anyone. The robot, logos and pictures [stay Nexlevr's](skills/nexlevr-world/ASSETS-LICENSE.md).
 
 <br clear="right">
 

@@ -2,6 +2,7 @@
   "name": "Nexlevr World assets",
   "updated": "2026-12-28",
   "how_to_use": "Match the need to 'description'. Use 'file' if you cloned the repo, or 'url' if you did not. Scenes are 1080 x 1350 with clear space at the top for words.",
+  "rights": "These assets belong to Nexlevr. Free to learn with and to share what you make, with credit. Ask first for paid work or another brand. See ../ASSETS-LICENSE.md",
   "colors": {
     "red": "#DC1411",
     "black": "#13110F",

@@ -1,6 +1,7 @@
 ---
 name: nexlevr-world
 description: Create in the Nexlevr style, with its red robot mascot, YOU the tiny shop, BIG CO. and the toy planet called Nexlevr World. Use for posts, carousels, posters, pages, 3D scenes, short films, stories or copy for Nexlevr, or when someone wants to build their own brand world this way.
+license: MIT for code and guides. Nexlevr keeps the rights to its art, name, logo and robot, see ASSETS-LICENSE.md.
 ---
 
 # Nexlevr World

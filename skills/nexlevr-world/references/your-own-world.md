@@ -46,4 +46,4 @@ stage.render();
 
 ## Please leave these behind
 
-The Nexlevr name and logo, the robot, the sticker art and Janeesh's face stand for Nexlevr. Don't use them for another brand, and don't make anything that looks like it comes from Nexlevr when it doesn't.
+The Nexlevr name and logo, the robot, the sticker art and Janeesh's face stand for Nexlevr. Don't use them for another brand, and don't make anything that looks like it comes from Nexlevr when it doesn't. The full rules are in [ASSETS-LICENSE.md](../ASSETS-LICENSE.md).

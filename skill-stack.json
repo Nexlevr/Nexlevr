@@ -1,0 +1,594 @@
+{
+  "name": "NexLevr Skill Stack",
+  "description": "32 public GitHub repos for students and business owners, grouped into three paths. Each has one first task.",
+  "updated": "2026-12-28",
+  "publisher": {
+    "name": "Nexlevr",
+    "website": "https://nexlevr.janeeshp.com",
+    "github": "https://github.com/Nexlevr"
+  },
+  "human_guide": "https://github.com/Nexlevr/Nexlevr/blob/main/SKILL-STACK.md",
+  "notes": [
+    "Every repo in this list is a fork. Nexlevr did not write them. Credit the project in 'original'.",
+    "license 'custom' or 'none stated' means GitHub did not recognise a standard license. Read the license in the repo before commercial use.",
+    "A fork can be behind the original. For the newest version, use 'original'."
+  ],
+  "paths": {
+    "students": "Learn, build a portfolio, get hired",
+    "business": "Plan, market and sell",
+    "automation": "Save time with workflows and AI"
+  },
+  "repos": [
+    {
+      "name": "developer-roadmap",
+      "path": "students",
+      "order": 1,
+      "what_you_get": "Step-by-step maps for tech careers",
+      "first_win": "Choose one role and mark what you already know",
+      "goals": [
+        "choose a career",
+        "learn to code",
+        "plan learning"
+      ],
+      "url": "https://github.com/Nexlevr/developer-roadmap",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/developer-roadmap/master/readme.md",
+      "original": "https://github.com/nilbuild/developer-roadmap",
+      "license": "custom"
+    },
+    {
+      "name": "free-programming-books",
+      "path": "students",
+      "order": 2,
+      "what_you_get": "A huge list of free books and courses",
+      "first_win": "Pick one book and finish chapter one",
+      "goals": [
+        "find free books",
+        "learn to code",
+        "free courses"
+      ],
+      "url": "https://github.com/Nexlevr/free-programming-books",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/free-programming-books/main/README.md",
+      "original": "https://github.com/EbookFoundation/free-programming-books",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "generative-ai-for-beginners",
+      "path": "students",
+      "order": 3,
+      "what_you_get": "21 lessons on building with generative AI",
+      "first_win": "Build one small text app and post a demo",
+      "goals": [
+        "learn generative AI",
+        "learn prompting",
+        "build an AI app"
+      ],
+      "url": "https://github.com/Nexlevr/generative-ai-for-beginners",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/generative-ai-for-beginners/main/README.md",
+      "original": "https://github.com/microsoft/generative-ai-for-beginners",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-agents-for-beginners",
+      "path": "students",
+      "order": 4,
+      "what_you_get": "18 lessons on AI agents",
+      "first_win": "Give an agent one tool and show it working",
+      "goals": [
+        "learn AI agents",
+        "build an agent"
+      ],
+      "url": "https://github.com/Nexlevr/ai-agents-for-beginners",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/ai-agents-for-beginners/main/README.md",
+      "original": "https://github.com/microsoft/ai-agents-for-beginners",
+      "license": "MIT"
+    },
+    {
+      "name": "Data-Science-For-Beginners",
+      "path": "students",
+      "order": 5,
+      "what_you_get": "10 weeks, 20 lessons",
+      "first_win": "Answer one question with a public dataset and a chart",
+      "goals": [
+        "learn data science",
+        "analyse data",
+        "make charts"
+      ],
+      "url": "https://github.com/Nexlevr/Data-Science-For-Beginners",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/Data-Science-For-Beginners/main/README.md",
+      "original": "https://github.com/microsoft/Data-Science-For-Beginners",
+      "license": "MIT"
+    },
+    {
+      "name": "Security-101",
+      "path": "students",
+      "order": 6,
+      "what_you_get": "8 cybersecurity lessons",
+      "first_win": "Check your own accounts against what you learn",
+      "goals": [
+        "learn cybersecurity",
+        "protect accounts"
+      ],
+      "url": "https://github.com/Nexlevr/Security-101",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/Security-101/main/README.md",
+      "original": "https://github.com/microsoft/Security-101",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "project-based-learning",
+      "path": "students",
+      "order": 7,
+      "what_you_get": "Project tutorials, sorted by language",
+      "first_win": "Finish one and publish it on your GitHub",
+      "goals": [
+        "find a project",
+        "build a portfolio",
+        "learn by doing"
+      ],
+      "url": "https://github.com/Nexlevr/project-based-learning",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/project-based-learning/master/README.md",
+      "original": "https://github.com/practical-tutorials/project-based-learning",
+      "license": "MIT"
+    },
+    {
+      "name": "build-your-own-x",
+      "path": "students",
+      "order": 8,
+      "what_you_get": "Guides to rebuilding real tech from scratch",
+      "first_win": "Rebuild one tool you use every day",
+      "goals": [
+        "understand how tools work",
+        "build a portfolio",
+        "advanced projects"
+      ],
+      "url": "https://github.com/Nexlevr/build-your-own-x",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/build-your-own-x/master/README.md",
+      "original": "https://github.com/codecrafters-io/build-your-own-x",
+      "license": "none stated"
+    },
+    {
+      "name": "LLMs-from-scratch",
+      "path": "students",
+      "order": 9,
+      "what_you_get": "Code a ChatGPT-like model in PyTorch",
+      "first_win": "Run the first chapter and explain it in a post",
+      "goals": [
+        "understand how LLMs work",
+        "learn PyTorch"
+      ],
+      "url": "https://github.com/Nexlevr/LLMs-from-scratch",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/LLMs-from-scratch/main/README.md",
+      "original": "https://github.com/rasbt/LLMs-from-scratch",
+      "license": "custom"
+    },
+    {
+      "name": "system-design-primer",
+      "path": "students",
+      "order": 10,
+      "what_you_get": "How large systems are designed",
+      "first_win": "Sketch the design of one app you like",
+      "goals": [
+        "learn system design",
+        "prepare for interviews"
+      ],
+      "url": "https://github.com/Nexlevr/system-design-primer",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/system-design-primer/master/README.md",
+      "original": "https://github.com/donnemartin/system-design-primer",
+      "license": "custom"
+    },
+    {
+      "name": "coding-interview-university",
+      "path": "students",
+      "order": 11,
+      "what_you_get": "A full computer science study plan",
+      "first_win": "Plan your first week and stick to it",
+      "goals": [
+        "prepare for placements",
+        "prepare for interviews",
+        "learn computer science"
+      ],
+      "url": "https://github.com/Nexlevr/coding-interview-university",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/coding-interview-university/main/README.md",
+      "original": "https://github.com/jwasham/coding-interview-university",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "name": "career-ops",
+      "path": "students",
+      "order": 12,
+      "what_you_get": "AI job search that runs on your computer",
+      "first_win": "Score one job post against your CV",
+      "goals": [
+        "find a job",
+        "improve a CV",
+        "track applications"
+      ],
+      "url": "https://github.com/Nexlevr/career-ops",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/career-ops/main/README.md",
+      "original": "https://github.com/career-ops-hq/career-ops",
+      "license": "MIT"
+    },
+    {
+      "name": "pm-skills",
+      "path": "business",
+      "order": 1,
+      "what_you_get": "Strategy, market research and go-to-market",
+      "first_win": "Write a one-page plan for one offer",
+      "goals": [
+        "business strategy",
+        "pricing",
+        "market research",
+        "go-to-market"
+      ],
+      "url": "https://github.com/Nexlevr/pm-skills",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/pm-skills/main/README.md",
+      "original": "https://github.com/phuryn/pm-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "claude-skills",
+      "path": "business",
+      "order": 2,
+      "what_you_get": "410 skills, with a C-level advisor set",
+      "first_win": "Put one hard decision to the advisors",
+      "goals": [
+        "business strategy",
+        "executive advice",
+        "make a decision"
+      ],
+      "url": "https://github.com/Nexlevr/claude-skills",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/claude-skills/main/README.md",
+      "original": "https://github.com/alirezarezvani/claude-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "gstack",
+      "path": "business",
+      "order": 3,
+      "what_you_get": "Planning, review and QA skills for shipping products",
+      "first_win": "Run one idea through /office-hours",
+      "goals": [
+        "test a business idea",
+        "plan a product",
+        "review code",
+        "ship software"
+      ],
+      "url": "https://github.com/Nexlevr/gstack",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/gstack/main/README.md",
+      "original": "https://github.com/garrytan/gstack",
+      "license": "MIT"
+    },
+    {
+      "name": "marketingskills",
+      "path": "business",
+      "order": 4,
+      "what_you_get": "Copy, SEO, ads, pricing and launch skills",
+      "first_win": "Audit and rewrite one landing page",
+      "goals": [
+        "marketing",
+        "copywriting",
+        "SEO",
+        "ads",
+        "pricing",
+        "launch",
+        "cold email"
+      ],
+      "url": "https://github.com/Nexlevr/marketingskills",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/marketingskills/main/README.md",
+      "original": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT"
+    },
+    {
+      "name": "agency-agents",
+      "path": "business",
+      "order": 5,
+      "what_you_get": "A team of specialist AI agents",
+      "first_win": "Hand one marketing task to an agent",
+      "goals": [
+        "delegate marketing work",
+        "delegate design work",
+        "specialist AI agents"
+      ],
+      "url": "https://github.com/Nexlevr/agency-agents",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/agency-agents/main/README.md",
+      "original": "https://github.com/msitarzewski/agency-agents",
+      "license": "MIT"
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "path": "business",
+      "order": 6,
+      "what_you_get": "Design guidance for web and mobile",
+      "first_win": "Redesign your weakest screen",
+      "goals": [
+        "design a website",
+        "design an app",
+        "improve UI"
+      ],
+      "url": "https://github.com/Nexlevr/ui-ux-pro-max-skill",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/ui-ux-pro-max-skill/main/README.md",
+      "original": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "OpenMontage",
+      "path": "business",
+      "order": 7,
+      "what_you_get": "Make videos with AI agents, from script to render",
+      "first_win": "Make one short promo",
+      "goals": [
+        "make a video",
+        "make a promo",
+        "edit video with AI"
+      ],
+      "url": "https://github.com/Nexlevr/OpenMontage",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/OpenMontage/main/README.md",
+      "original": "https://github.com/calesthio/OpenMontage",
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "postiz-app",
+      "path": "business",
+      "order": 8,
+      "what_you_get": "A social media scheduler",
+      "first_win": "Schedule one week of posts",
+      "goals": [
+        "schedule social media posts",
+        "manage social accounts"
+      ],
+      "url": "https://github.com/Nexlevr/postiz-app",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/postiz-app/main/README.md",
+      "original": "https://github.com/gitroomhq/postiz-app",
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "twenty",
+      "path": "business",
+      "order": 9,
+      "what_you_get": "An open alternative to Salesforce",
+      "first_win": "Add your last ten leads",
+      "goals": [
+        "CRM",
+        "track leads",
+        "manage sales"
+      ],
+      "url": "https://github.com/Nexlevr/twenty",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/twenty/main/README.md",
+      "original": "https://github.com/twentyhq/twenty",
+      "license": "custom"
+    },
+    {
+      "name": "knowledge-work-plugins",
+      "path": "business",
+      "order": 10,
+      "what_you_get": "Plugins for everyday office work",
+      "first_win": "Install the one for the job you do most",
+      "goals": [
+        "office work",
+        "productivity",
+        "Claude plugins"
+      ],
+      "url": "https://github.com/Nexlevr/knowledge-work-plugins",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/knowledge-work-plugins/main/README.md",
+      "original": "https://github.com/anthropics/knowledge-work-plugins",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "awesome-selfhosted",
+      "path": "business",
+      "order": 11,
+      "what_you_get": "Free software you can host yourself",
+      "first_win": "Find a replacement for one paid tool",
+      "goals": [
+        "replace paid software",
+        "cut software costs",
+        "self-host"
+      ],
+      "url": "https://github.com/Nexlevr/awesome-selfhosted",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/awesome-selfhosted/master/README.md",
+      "original": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "license": "custom"
+    },
+    {
+      "name": "n8n",
+      "path": "automation",
+      "order": 1,
+      "what_you_get": "Workflow automation with 400+ integrations",
+      "first_win": "Connect two apps you already use",
+      "goals": [
+        "automate a workflow",
+        "connect apps"
+      ],
+      "url": "https://github.com/Nexlevr/n8n",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/n8n/master/README.md",
+      "original": "https://github.com/n8n-io/n8n",
+      "license": "custom"
+    },
+    {
+      "name": "awesome-n8n-templates",
+      "path": "automation",
+      "order": 2,
+      "what_you_get": "280+ ready-made n8n workflows",
+      "first_win": "Import one and adapt it",
+      "goals": [
+        "ready-made automation",
+        "n8n templates"
+      ],
+      "url": "https://github.com/Nexlevr/awesome-n8n-templates",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/awesome-n8n-templates/main/README.md",
+      "original": "https://github.com/enescingoz/awesome-n8n-templates",
+      "license": "custom"
+    },
+    {
+      "name": "n8n-mcp",
+      "path": "automation",
+      "order": 3,
+      "what_you_get": "Lets AI assistants build and test n8n workflows",
+      "first_win": "Describe a workflow and let AI draft it",
+      "goals": [
+        "build n8n workflows with AI",
+        "debug n8n"
+      ],
+      "url": "https://github.com/Nexlevr/n8n-mcp",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/n8n-mcp/main/README.md",
+      "original": "https://github.com/czlonkowski/n8n-mcp",
+      "license": "MIT"
+    },
+    {
+      "name": "n8n-skills",
+      "path": "automation",
+      "order": 4,
+      "what_you_get": "Teaches Claude Code to build n8n workflows well",
+      "first_win": "Fix one workflow that keeps failing",
+      "goals": [
+        "build n8n workflows with Claude Code",
+        "fix n8n workflows"
+      ],
+      "url": "https://github.com/Nexlevr/n8n-skills",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/n8n-skills/main/README.md",
+      "original": "https://github.com/czlonkowski/n8n-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "self-hosted-ai-starter-kit",
+      "path": "automation",
+      "order": 5,
+      "what_you_get": "n8n plus AI tools on your own machine",
+      "first_win": "Get it running and build one flow",
+      "goals": [
+        "run AI locally",
+        "run n8n locally",
+        "private AI"
+      ],
+      "url": "https://github.com/Nexlevr/self-hosted-ai-starter-kit",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/self-hosted-ai-starter-kit/main/README.md",
+      "original": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "activepieces",
+      "path": "automation",
+      "order": 6,
+      "what_you_get": "A no-code automation platform, similar to Zapier",
+      "first_win": "Automate one handoff you do by hand",
+      "goals": [
+        "no-code automation",
+        "Zapier alternative"
+      ],
+      "url": "https://github.com/Nexlevr/activepieces",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/activepieces/main/README.md",
+      "original": "https://github.com/activepieces/activepieces",
+      "license": "custom"
+    },
+    {
+      "name": "dify",
+      "path": "automation",
+      "order": 7,
+      "what_you_get": "A workspace for building AI agents and workflows",
+      "first_win": "Build a chatbot that knows your FAQ",
+      "goals": [
+        "build a chatbot",
+        "build an AI app",
+        "RAG"
+      ],
+      "url": "https://github.com/Nexlevr/dify",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/dify/main/README.md",
+      "original": "https://github.com/langgenius/dify",
+      "license": "custom"
+    },
+    {
+      "name": "firecrawl",
+      "path": "automation",
+      "order": 8,
+      "what_you_get": "Gives AI agents clean data from the web",
+      "first_win": "Turn one public page into structured notes",
+      "goals": [
+        "collect web data",
+        "scrape a website",
+        "research"
+      ],
+      "url": "https://github.com/Nexlevr/firecrawl",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/firecrawl/main/README.md",
+      "original": "https://github.com/firecrawl/firecrawl",
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "awesome-llm-apps",
+      "path": "automation",
+      "order": 9,
+      "what_you_get": "100+ AI agent and RAG apps",
+      "first_win": "Run one app with your own documents",
+      "goals": [
+        "AI app examples",
+        "build an agent",
+        "RAG"
+      ],
+      "url": "https://github.com/Nexlevr/awesome-llm-apps",
+      "readme_raw": "https://raw.githubusercontent.com/Nexlevr/awesome-llm-apps/main/README.md",
+      "original": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "license": "Apache-2.0"
+    }
+  ],
+  "combos": [
+    {
+      "name": "Founder's boardroom",
+      "repos": [
+        "pm-skills",
+        "claude-skills",
+        "gstack"
+      ],
+      "how": "pm-skills writes the plan, claude-skills challenges it, gstack helps you ship it."
+    },
+    {
+      "name": "Content engine",
+      "repos": [
+        "marketingskills",
+        "OpenMontage",
+        "postiz-app"
+      ],
+      "how": "marketingskills for the words, OpenMontage for the video, postiz-app for the schedule."
+    },
+    {
+      "name": "Landing page sprint",
+      "repos": [
+        "marketingskills",
+        "ui-ux-pro-max-skill"
+      ],
+      "how": "marketingskills for the copy, ui-ux-pro-max-skill for the look."
+    },
+    {
+      "name": "Automation desk",
+      "repos": [
+        "n8n",
+        "awesome-n8n-templates",
+        "n8n-mcp",
+        "n8n-skills"
+      ],
+      "how": "n8n to run it, awesome-n8n-templates to start fast, n8n-mcp and n8n-skills to build your own."
+    },
+    {
+      "name": "Sales desk",
+      "repos": [
+        "twenty",
+        "n8n"
+      ],
+      "how": "twenty to track leads, n8n to handle the follow-up reminders."
+    },
+    {
+      "name": "Portfolio weekend",
+      "repos": [
+        "build-your-own-x",
+        "awesome-llm-apps"
+      ],
+      "how": "build-your-own-x for the idea, awesome-llm-apps for the AI layer."
+    },
+    {
+      "name": "Placement season",
+      "repos": [
+        "coding-interview-university",
+        "system-design-primer",
+        "career-ops"
+      ],
+      "how": "coding-interview-university to study, system-design-primer to go deeper, career-ops to apply."
+    }
+  ]
+}

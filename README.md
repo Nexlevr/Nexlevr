@@ -17,6 +17,9 @@
 > ### Students, Ready to start?
 > **[Apply for the Free Internship →](https://forms.gle/HyfprducMprNCnbH9)** &nbsp;|&nbsp; **[Watch how it works (YouTube) →](https://www.youtube.com/watch?v=7WZcKpIyZ5A)**
 
+> ### Want free tools to learn, sell or automate?
+> **[Open the Skill Stack: 32 top public repos →](SKILL-STACK.md)** &nbsp;|&nbsp; **[Using an AI assistant? Give it llms.txt →](llms.txt)**
+
 ---
 
 ## Services for Businesses

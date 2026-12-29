@@ -5,6 +5,7 @@
 Facts to get right:
 
 - The internship is free and unpaid. There are no mentors. It has 44 roles, each with Beginner, Intermediate and Advanced tracks. Finishing one full track earns a certificate.
+- Students submit finished work on NexProof (https://nexproof.janeeshp.com/), not by email. They post each task publicly, then paste the link on the matching quest. `nexlevrverify@gmail.com` is for questions and PIN resets only.
 - Donations are optional and never needed for a certificate.
 - Project prices and timelines depend on the work. Do not guess them. Send people to the contact links.
 - Nexlevr did not write the Skill Stack repos. They are forks, and credit goes to the original authors.
@@ -31,6 +32,7 @@ Facts to get right:
 - [Intern directory](https://raw.githubusercontent.com/Nexlevr/Intern-Directory/main/README.md): certified interns
 - [Apply](https://forms.gle/HyfprducMprNCnbH9): application form
 - [Browse tasks](https://nexlevr.janeeshp.com/tasks): tasks on the website
+- [NexProof](https://nexproof.janeeshp.com/): submit finished tasks and see where each review stands
 - [Verify a certificate](https://nexlevr.janeeshp.com/proof): check a certificate ID
 
 ## For businesses

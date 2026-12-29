@@ -30,7 +30,8 @@ Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh
 | For | Use |
 |---|---|
 | A business project | [WhatsApp](https://wa.me/917603914829), [book a call](https://cal.com/janeesh) or `nexlevr@janeeshp.com` |
-| Internship and certificates | `nexlevrverify@gmail.com` |
+| Submitting internship work | [NexProof](https://nexproof.janeeshp.com/) |
+| Internship and certificate questions | `nexlevrverify@gmail.com` |
 
 ## Never state
 

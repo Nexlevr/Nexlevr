@@ -65,10 +65,12 @@ Students often finish courses with no real experience and nothing to show employ
 | **02** | **Choose your domain** | Pick the role you want to learn (such as AI, design, marketing, data, or security). |
 | **03** | **Pick a track** | Select **Beginner**, **Intermediate**, or **Advanced**. Completing one full track earns your certificate; completing all three builds a stronger portfolio. |
 | **04** | **Complete every task** | Use the free resources provided and finish all tasks in your track at your own pace before your end date. |
-| **05** | **Share your work publicly** | Post what you built on LinkedIn, Instagram, GitHub, or another platform and tag **@nexlevr**. Posts, videos, demos, and project links all count. |
-| **06** | **Email your links** | Send your name, domain, track, and post links to `nexlevrverify@gmail.com` before your internship end date. |
-| **07** | **Get verified** | The Nexlevr team reviews your posts and confirms every task in your track is complete. |
-| **08** | **Receive your certificate** | Sent within one week after your internship end date. |
+| **05** | **Share your work publicly** | Post each task on LinkedIn, Instagram, GitHub, or another platform and tag **@nexlevr**. Posts, videos, demos, and project links all count. |
+| **06** | **Submit on NexProof** | Open **[NexProof](https://nexproof.janeeshp.com/)**, paste each link on its matching quest and get a receipt number. Submit everything before your internship end date. |
+| **07** | **Get verified** | The Nexlevr team reviews every quest. Sign in to NexProof to see if it is Received, Approved or Needs fix. |
+| **08** | **Receive your certificate** | Sent on or just before your internship end date, once every quest in your track is verified. |
+
+**First time on NexProof?** Use the same name and email as in your application form, choose your batch and domain, then set a 6-digit PIN. Your certificate is made from these details.
 
 **Missed your end date?** Apply again for next month. The tasks you already finished still count.
 
@@ -93,7 +95,7 @@ Donations are optional and never needed for a certificate. [Support free learnin
 | :--- | :--- |
 | **Business inquiries** | `nexlevr@janeeshp.com` · [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) · [Book a call](https://cal.com/janeesh) |
 | **Website** | [nexlevr.janeeshp.com](https://nexlevr.janeeshp.com) |
-| **Student task submissions** | `nexlevrverify@gmail.com` |
+| **Student task submissions** | [NexProof](https://nexproof.janeeshp.com/) *(please don't email your links)* |
 | **Student questions & support** | `nexlevrverify@gmail.com` *(typical reply within a day)* |
 | **Video walkthrough** | [Watch how the internship works (YouTube)](https://www.youtube.com/watch?v=7WZcKpIyZ5A) |
 | **Social & code** | [LinkedIn](https://www.linkedin.com/company/103313540/) · [Instagram](https://www.instagram.com/nexlevr/) · [GitHub](https://github.com/Nexlevr) |

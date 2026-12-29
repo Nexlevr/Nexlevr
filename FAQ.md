@@ -37,7 +37,7 @@ Fill in the internship form once and pick your role. Your offer letter has your 
 ### Is this internship remote or offline?
 <!-- id: remote | words: online office location work from home wfh -->
 
-It is completely remote. You do the tasks from anywhere, publish your work online and email us the links.
+It is completely remote. You do the tasks from anywhere, publish your work online and submit the links on NexProof, our proof portal.
 
 ### Will I get a mentor or trainer?
 <!-- id: mentor | words: guide teacher support class live session training -->
@@ -116,16 +116,16 @@ Yes. All tasks and resources are open and free to use for your own learning, whi
 ### How do I complete the tasks?
 <!-- id: how-to-do-tasks | words: work assignment where find steps process -->
 
-Open your role on the Tasks page and choose a track. For each task: read the resources, build what it asks for, post it publicly and tag Nexlevr, then email us the link.
+Open your role on the Tasks page and choose a track. For each task: read the resources, build what it asks for, post it publicly and tag Nexlevr, then submit the link on the matching quest in NexProof. Each task is one quest.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks)
+[Browse tasks](https://nexlevr.janeeshp.com/tasks) · [Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### When can I start working on the tasks?
 <!-- id: when-start | words: begin timing schedule hours daily -->
 
 Anytime you want. The program is self-paced, so you choose when to begin and how much to do each day.
 
-Just finish every task in your track and email us your links before your internship end date.
+Just finish every task in your track and submit each one on NexProof before your internship end date.
 
 ### How long is the internship?
 <!-- id: how-long | words: duration weeks months days period time dates -->
@@ -135,20 +135,20 @@ Your start and end dates are in your offer letter. Within those dates, you set y
 ### What if I finish early?
 <!-- id: finish-early | words: before end date fast quick sooner -->
 
-Well done. Email us your links as soon as you're done.
+Well done. Submit your links on NexProof as soon as you're done.
 
-Certificates still go out within one week after your end date, for everyone. You can use the extra time to try another track.
+Certificates still go out on or just before your end date, for everyone. You can use the extra time to try another track.
 
-[Email your links](mailto:nexlevrverify@gmail.com)
+[Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### I missed my end date. Can I still get my certificate?
 <!-- id: miss-deadline | words: late deadline extension extend missed over passed exams sick reapply again next month -->
 
 Sorry, not for that month. Apply again for next month with the same form.
 
-The tasks you already finished still count. Finish what's left and email us all your links before your new end date. Your certificate will have next month's dates.
+The tasks you already finished still count. Finish what's left and submit it on NexProof before your new end date. Your certificate will have next month's dates.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform) · [Email your links](mailto:nexlevrverify@gmail.com)
+[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform) · [Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### I won't finish before my end date. What should I do?
 <!-- id: running-late | words: extension extend deadline more time delay busy exams -->
@@ -157,12 +157,12 @@ Do as much as you can, then apply again for next month. Your finished tasks stil
 
 [Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform)
 
-### I finished my tasks but forgot to email them before my end date. What now?
+### I finished my tasks but forgot to submit them before my end date. What now?
 <!-- id: forgot-to-email | words: forgot late send submit missed links -->
 
-Apply again for next month. Your work still counts, so you don't need to redo it. Email us the same links before your new end date, and your certificate will have next month's dates.
+Apply again for next month. Your work still counts, so you don't need to redo it. Submit the same links on NexProof before your new end date, and your certificate will have next month's dates.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform) · [Email your links](mailto:nexlevrverify@gmail.com)
+[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform) · [Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### Can I use ChatGPT, Claude or other AI tools?
 <!-- id: use-ai | words: chatgpt claude gemini copilot plagiarism copy cheat -->
@@ -181,7 +181,7 @@ Start with the Resources track for your role, which has free courses, guides and
 ### My ticked-off tasks disappeared. Is my progress lost?
 <!-- id: progress-lost | words: progress saved missing reset checkbox device phone laptop -->
 
-The ticks are saved only in the browser you used, so they won't show on another device or after you clear your browser data. They are just for you: we check the links you email us, not the ticks.
+The ticks are saved only in the browser you used, so they won't show on another device or after you clear your browser data. They are just for you: we check the links you submit on NexProof, not the ticks.
 
 ### Who owns the work I create?
 <!-- id: who-owns-work | words: ownership rights copyright portfolio -->
@@ -205,21 +205,41 @@ Your posts are how we check that the tasks are done. They also become proof of w
 ### How do I submit my work?
 <!-- id: how-to-submit | words: send mail email submission link address -->
 
-Email your name, domain, track and post links to nexlevrverify@gmail.com before your internship end date.
+Submit every link on NexProof before your internship end date. Please don't email your links.
 
-[Email your links](mailto:nexlevrverify@gmail.com)
+The first time, enter the same name and email as in your application form, choose your batch and domain, and set a 6-digit PIN. Then open the quest that matches your task, paste your post link and keep the receipt number.
 
-### What should I write in the submission email?
+[Submit on NexProof](https://nexproof.janeeshp.com/)
+
+### What do I need before I submit on NexProof?
 <!-- id: submit-email-content | words: format template example subject -->
 
-Keep it simple: your full name, your domain, the track you completed (Beginner, Intermediate or Advanced), and a link to each post. Open each link in a private window first to check that anyone can see it.
+The name and email from your application form, your batch, your domain, and a public link for each task. Your certificate is made from these details, so check the spelling.
 
-[Email your links](mailto:nexlevrverify@gmail.com)
+Open each link in a private window first to check that anyone can see it.
+
+[Submit on NexProof](https://nexproof.janeeshp.com/)
+
+### How do I know if my work was accepted?
+<!-- id: submission-status | words: received approved needs fix pending review dashboard receipt check rejected -->
+
+Sign in to NexProof with your email and PIN. Each submission shows Received, Approved or Needs fix. If one says Needs fix, correct the work and submit it again.
+
+[Open NexProof](https://nexproof.janeeshp.com/)
+
+### I forgot my NexProof PIN. What should I do?
+<!-- id: forgot-pin | words: password login reset sign in locked account access -->
+
+Email us from the address you used on NexProof, and the team will reset it.
+
+[Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
 
 ### Which email address should I use?
 <!-- id: wrong-email | words: contact support address -->
 
-Always nexlevrverify@gmail.com. Use it for finished work, doubts and certificate questions.
+Always nexlevrverify@gmail.com. Use it for doubts, NexProof PIN resets and certificate questions.
+
+Don't send finished work there. Submit it on NexProof.
 
 [Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
 
@@ -228,26 +248,26 @@ Always nexlevrverify@gmail.com. Use it for finished work, doubts and certificate
 ### How do I get my certificate?
 <!-- id: get-certificate | words: receive earn requirements eligible -->
 
-Complete every task in at least one full track and email us your links before your end date. We check your posts, then send your certificate within one week after your end date.
+Complete every task in at least one full track and submit each one on NexProof before your end date. Once we have verified every quest in that track, you receive your certificate on or just before your end date.
 
-[Email your links](mailto:nexlevrverify@gmail.com)
+[Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### When will I receive my certificate?
 <!-- id: when-certificate | words: how long wait date days delivery time -->
 
-Within one week after your internship end date, once we have checked your work. Your end date is in your offer letter.
+On or just before your internship end date, once we have verified every quest in your track. Your end date is in your offer letter.
 
 ### My college needs the certificate before my end date. Can I get it early?
 <!-- id: certificate-early | words: urgent sooner fast early submission college deadline -->
 
-No. Certificates go out within one week after the end date, for everyone. Check your college's deadline before you apply, so your dates fit.
+No. Certificates go out on or just before the end date, for everyone. Check your college's deadline before you apply, so your dates fit.
 
 ### I haven't received my certificate. What now?
 <!-- id: certificate-not-received | words: not got delay delayed pending missing late spam -->
 
-First check that a week has passed since your end date, and look in your spam folder. Then email us your full name, role, end date and post links.
+First check that your end date has passed and that every quest in your track says Approved on NexProof. Look in your spam folder too. If it still isn't there, email us your full name, role, end date and receipt numbers.
 
-[Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
+[Open NexProof](https://nexproof.janeeshp.com/) · [Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
 
 ### How can I verify that a certificate is valid?
 <!-- id: check-certificate | words: authentic check real fake id portal genuine -->

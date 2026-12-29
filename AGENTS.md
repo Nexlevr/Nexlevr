@@ -38,6 +38,7 @@ Examples:
 
 - Answer from `FAQ.md`. If the answer is not there, say so and share the contact links in `README.md`.
 - Do not guess prices, timelines, or whether a college will accept a certificate.
+- Send students to [NexProof](https://nexproof.janeeshp.com/) to submit finished work. Never tell them to email their links.
 - Do not say the internship is paid, or that it includes a mentor. It has neither.
 
 ## When someone wants to make something in the Nexlevr style

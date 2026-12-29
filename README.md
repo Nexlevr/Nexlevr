@@ -11,7 +11,7 @@
 <a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp" width="270" alt="Get Nexlevr stickers and brand art"></a>
 </p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=7WZcKpIyZ5A"><strong>Watch how the internship works (YouTube)</strong></a> &nbsp;|&nbsp; <a href="llms.txt"><strong>Using an AI assistant? Give it llms.txt</strong></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=8QTNz8EJdN0"><strong>Watch how the internship works (YouTube)</strong></a> &nbsp;|&nbsp; <a href="llms.txt"><strong>Using an AI assistant? Give it llms.txt</strong></a></p>
 
 ---
 
@@ -97,7 +97,7 @@ Donations are optional and never needed for a certificate. [Support free learnin
 | **Website** | [nexlevr.janeeshp.com](https://nexlevr.janeeshp.com) |
 | **Student task submissions** | [NexProof](https://nexproof.janeeshp.com/) *(please don't email your links)* |
 | **Student questions & support** | `nexlevrverify@gmail.com` *(typical reply within a day)* |
-| **Video walkthrough** | [Watch how the internship works (YouTube)](https://www.youtube.com/watch?v=7WZcKpIyZ5A) |
+| **Video walkthrough** | [Watch how the internship works (YouTube)](https://www.youtube.com/watch?v=8QTNz8EJdN0) |
 | **Social & code** | [LinkedIn](https://www.linkedin.com/company/103313540/) · [Instagram](https://www.instagram.com/nexlevr/) · [GitHub](https://github.com/Nexlevr) |
 
 <br />

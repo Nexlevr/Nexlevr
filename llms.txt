@@ -11,6 +11,12 @@ Facts to get right:
 - Project prices and timelines depend on the work. Do not guess them. Send people to the contact links.
 - Nexlevr did not write the Skill Stack repos. They are forks, and credit goes to the original authors.
 
+## Where things live
+
+- Main website: https://nexlevr.janeeshp.com (services, work and contact)
+- Courses, tasks, applying and submitting work: https://nexproof.janeeshp.com
+- Every repo: https://nexlevr.github.io/Nexlevr/repos/
+
 ## Start here
 
 - [Master sheet](https://raw.githubusercontent.com/Nexlevr/.github/main/repos.json): every public Nexlevr repo as data. People can [browse it here](https://nexlevr.github.io/Nexlevr/repos/)
@@ -37,9 +43,8 @@ Facts to get right:
 - [Class 6 to 9 guides](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/School_Class_6_to_9/README.md): how chatbots work, safe use, good prompts
 - [Class 10 to 12 guides](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/School_Class_10_to_12/README.md): how LLMs work, study with AI, build a chatbot
 - [Intern directory](https://raw.githubusercontent.com/Nexlevr/Intern-Directory/main/README.md): certified interns
-- [Apply](https://forms.gle/HyfprducMprNCnbH9): application form
-- [Browse tasks](https://nexlevr.janeeshp.com/tasks): tasks on the website
-- [NexProof](https://nexproof.janeeshp.com/): submit finished tasks and see where each review stands
+- [Apply](https://nexproof.janeeshp.com/#apply): pick a course and send the application form on NexProof
+- [NexProof](https://nexproof.janeeshp.com/): courses and tasks, submitting finished work, and where each review stands
 - [Verify a certificate](https://nexlevr.janeeshp.com/proof): check a certificate ID
 
 ## For businesses

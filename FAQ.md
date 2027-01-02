@@ -30,9 +30,9 @@ Anyone who completes the assigned tasks receives an internship certificate.
 ### How do I apply?
 <!-- id: how-to-apply | words: join register registration signup sign up enroll enrol form start -->
 
-Fill in the internship form once and pick your role. Your offer letter has your internship start and end dates.
+Fill in the form on NexProof once and pick your course. Your offer letter has your internship start and end dates.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform)
+[Apply on NexProof](https://nexproof.janeeshp.com/#apply)
 
 ### Is this internship remote or offline?
 <!-- id: remote | words: online office location work from home wfh -->
@@ -62,7 +62,7 @@ Yes, and you can check it yourself before you apply. It is free, all the tasks a
 
 It is a self-paced program without a mentor or a stipend. If you need either of those, another internship may suit you better.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks) · [Verify a certificate](https://nexlevr.janeeshp.com/proof#verify) · [Open the intern directory](https://github.com/Nexlevr/Intern-Directory)
+[Read every course](https://nexlevr.github.io/Internship-Task-Hub/) · [Verify a certificate](https://nexlevr.janeeshp.com/proof#verify) · [Open the intern directory](https://github.com/Nexlevr/Intern-Directory)
 
 ### Is this a job or employment?
 <!-- id: is-it-a-job | words: salary employee hire placement work contract -->
@@ -74,7 +74,7 @@ No. It is a free, unpaid, learn-by-doing internship. It is not employment.
 
 No. The Beginner track starts with short, guided tasks that build the basics and give you your first piece of proof.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks)
+[Pick a course on NexProof](https://nexproof.janeeshp.com/#apply)
 
 ## Roles and tracks
 
@@ -85,7 +85,7 @@ There are two types of course. New Era covers areas such as AI, design, marketin
 
 School students in Classes 6 to 12 can use our free guides on working with AI. Those have nothing to submit.
 
-[See every course](https://nexlevr.github.io/Internship-Task-Hub/) · [Browse New Era tasks](https://nexlevr.janeeshp.com/tasks)
+[See every course](https://nexlevr.github.io/Internship-Task-Hub/) · [Pick one on NexProof](https://nexproof.janeeshp.com/#apply)
 
 ### What are the Beginner, Intermediate and Advanced tracks?
 <!-- id: tracks | words: level difficulty easy hard -->
@@ -111,16 +111,16 @@ Email us before you start on the new role, so your records match your work. Incl
 
 Yes. All tasks and resources are open and free to use for your own learning, whichever role you applied for.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks)
+[Read every course](https://nexlevr.github.io/Internship-Task-Hub/)
 
 ## Doing the tasks
 
 ### How do I complete the tasks?
 <!-- id: how-to-do-tasks | words: work assignment where find steps process -->
 
-Open your role on the Tasks page and choose a track. For each task: read the resources, build what it asks for, post it publicly and tag Nexlevr, then submit the link on the matching quest in NexProof. Each task is one quest.
+Open your course on NexProof and choose a track. For each task: read the resources, build what it asks for, post it publicly and tag Nexlevr, then submit the link on the matching quest in NexProof. Each task is one quest.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks) · [Submit on NexProof](https://nexproof.janeeshp.com/)
+[Open NexProof](https://nexproof.janeeshp.com/) · [Read every course](https://nexlevr.github.io/Internship-Task-Hub/)
 
 ### When can I start working on the tasks?
 <!-- id: when-start | words: begin timing schedule hours daily -->
@@ -150,21 +150,21 @@ Sorry, not for that month. Apply again for next month with the same form.
 
 The tasks you already finished still count. Finish what's left and submit it on NexProof before your new end date. Your certificate will have next month's dates.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform) · [Submit on NexProof](https://nexproof.janeeshp.com/)
+[Apply on NexProof](https://nexproof.janeeshp.com/#apply) · [Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### I won't finish before my end date. What should I do?
 <!-- id: running-late | words: extension extend deadline more time delay busy exams -->
 
 Do as much as you can, then apply again for next month. Your finished tasks still count, so you only need to complete the rest.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform)
+[Apply on NexProof](https://nexproof.janeeshp.com/#apply)
 
 ### I finished my tasks but forgot to submit them before my end date. What now?
 <!-- id: forgot-to-email | words: forgot late send submit missed links -->
 
 Apply again for next month. Your work still counts, so you don't need to redo it. Submit the same links on NexProof before your new end date, and your certificate will have next month's dates.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform) · [Submit on NexProof](https://nexproof.janeeshp.com/)
+[Apply on NexProof](https://nexproof.janeeshp.com/#apply) · [Submit on NexProof](https://nexproof.janeeshp.com/)
 
 ### Can I use ChatGPT, Claude or other AI tools?
 <!-- id: use-ai | words: chatgpt claude gemini copilot plagiarism copy cheat -->
@@ -178,7 +178,7 @@ What you can't do is pass off copied or AI-generated work as your own. That can 
 
 Start with the Resources track for your role, which has free courses, guides and videos. If you're still stuck, email us with your role, the task name and what you've tried.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks) · [Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
+[Read your course](https://nexlevr.github.io/Internship-Task-Hub/) · [Email nexlevrverify@gmail.com](mailto:nexlevrverify@gmail.com)
 
 ### My ticked-off tasks disappeared. Is my progress lost?
 <!-- id: progress-lost | words: progress saved missing reset checkbox device phone laptop -->
@@ -315,7 +315,7 @@ Colleges can check any certificate themselves on the Proof page. We don't manual
 
 Yes. You receive one after you apply, and it has your internship start and end dates.
 
-[Open the application form](https://docs.google.com/forms/d/e/1FAIpQLSdmv2HAImzjL8SfzElVfBUAARZra5vKhIWvVmnhsD6NSEkzHw/viewform)
+[Apply on NexProof](https://nexproof.janeeshp.com/#apply)
 
 ### Will my college accept this internship?
 <!-- id: college-accept | words: approved valid credits aicte university recognised recognized -->

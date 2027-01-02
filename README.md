@@ -3,8 +3,8 @@
 <p align="center"><strong>AI Innovation &amp; Business Growth Studio • Free Remote Student Internship</strong></p>
 
 <p align="center">
-<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
-<a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Browse the internship tasks"></a>
+<a href="https://nexproof.janeeshp.com/#apply"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
+<a href="https://nexproof.janeeshp.com"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Courses and tasks on NexProof"></a>
 <a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
 <a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="270" alt="Book a call about a business project"></a>
 <a href="SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp" width="270" alt="Open the Skill Stack: top public repos"></a>
@@ -62,7 +62,7 @@ Students often finish courses with no real experience and nothing to show employ
 
 | Step | Action | Details |
 | :---: | :--- | :--- |
-| **01** | **Apply** | Submit the **[Internship Application Form](https://forms.gle/HyfprducMprNCnbH9)** to receive your offer letter and end date. |
+| **01** | **Apply** | Fill in the **[application form on NexProof](https://nexproof.janeeshp.com/#apply)** to receive your offer letter and end date. |
 | **02** | **Choose your domain** | Pick the role you want to learn (such as AI, design, marketing, data, or security). |
 | **03** | **Pick a track** | Select **Beginner**, **Intermediate**, or **Advanced**. Completing one full track earns your certificate; completing all three builds a stronger portfolio. |
 | **04** | **Complete every task** | Use the free resources provided and finish all tasks in your track at your own pace before your end date. |
@@ -111,5 +111,8 @@ Donations are optional and never needed for a certificate. [Support free learnin
 
 </div>
 
-<!-- see-every-repo -->
+<!-- nexlevr-links:start -->
+<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Nexlevr website</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Courses and tasks on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Every repo</strong></a></p>
+
 <p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
+<!-- nexlevr-links:end -->

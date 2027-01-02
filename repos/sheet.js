@@ -5,10 +5,13 @@ const SHEET = ['https://raw.githubusercontent.com/Nexlevr/.github/main/repos.jso
 const ORG = 'https://api.github.com/orgs/Nexlevr/repos?type=public&sort=created&per_page=100';
 const LOOK = {new: 'red', learn: 'cream', build: 'ink', play: 'red', 'open-source': 'paper'};              // colour of each section
 const SPANS = {1: [8], 2: [4, 4], 3: [3, 3, 3], 4: [4, 4, 6, 6], 5: [4, 4, 4, 4, 4], 6: [5, 4, 3, 3, 3, 3]}; // how wide each sticker is, out of 12
-// Stickers on the title: x, y, size, tilt. On wide screens the numbers are shares of the title's own box, on phones of the whole first screen.
+// Stickers on the title, by name, then where each one goes: x, y, size, tilt. On wide screens the numbers are shares of the title's own box, on phones of the whole first screen.
+const PILE = ['65-janeesh-working', '62-robot-laptop', '09-typewriter', '17-brain-in-shades', '67-janeesh-megaphone', '78-founder-badge'];
 const WIDE = [[.41, .15, .15, -7], [.565, .555, .185, 7], [.93, .62, .175, 7], [.335, .565, .15, -8], [.765, .14, .125, 6], [1.03, .36, .13, 9]];
 const TALL = [[.27, .23, .42, -9], [.74, .18, .4, 8], [.8, .635, .38, -6], [.2, .645, .34, 9], [.52, .69, .26, -3], [.93, .44, .24, 10]];
 
+// The named stickers, in order. If one has left the sheet, the next free one takes its spot.
+const pick = (list, row) => { const named = PILE.map(n => list.find(x => row(x)?.sticker === n)), spare = list.filter(x => !named.includes(x)); return named.map(x => x || spare.shift()).filter(Boolean); };
 const $ = s => document.querySelector(s), root = document.documentElement, main = $('#sheet'), q = $('#q'), panel = $('#open'), tag = $('#tag');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) => a + (b - a) * t;
 const inout = t => t < .5 ? 4 * t * t * t : 1 - (2 - 2 * t) ** 3 / 2, out = t => 1 - (1 - t) ** 4, slap = t => t < 1 ? 1 - Math.cos(t * Math.PI * 1.5) * (1 - t) ** 2 : 1;
@@ -64,7 +67,7 @@ function measure() {
   vw = root.clientWidth; vh = innerHeight; const y = scrollY; for (const s of S.values()) s.box = null;
   for (const c of main.querySelectorAll('[data-id]')) { const s = S.get(c.dataset.id), b = c.querySelector('.st').getBoundingClientRect(); if (s) { s.box = {x: b.left, y: b.top + y, w: b.width, h: b.height}; s.cell = c; } }
   const h = $('.hero').getBoundingClientRect(), tall = vw / vh < .85, g = document.createRange(); g.selectNodeContents($('h1')); const tb = g.getBoundingClientRect(); S.forEach(s => { s.hero = null; }); hero = [];
-  if (!calm && !q.value) [...main.querySelectorAll('[data-id]')].slice(0, 6).forEach((c, i) => { const p = (tall ? TALL : WIDE)[i], s = S.get(c.dataset.id), b = tall ? {left: 0, top: h.top, width: vw, height: h.height} : tb; s.hero = {x: b.left + p[0] * b.width, y: b.top + y + p[1] * b.height, s: p[2] * b.width, r: p[3] * Math.PI / 180, i}; hero.push(s); });
+  if (!calm && !q.value) pick([...main.querySelectorAll('[data-id]')], c => S.get(c.dataset.id)?.r).forEach((c, i) => { const p = (tall ? TALL : WIDE)[i], s = S.get(c.dataset.id), b = tall ? {left: 0, top: h.top, width: vw, height: h.height} : tb; s.hero = {x: b.left + p[0] * b.width, y: b.top + y + p[1] * b.height, s: p[2] * b.width, r: p[3] * Math.PI / 180, i}; hero.push(s); });
   if (glx) { const d = Math.min(devicePixelRatio || 1, vw < 800 ? 2 : 1.75), H = vh + PADY * 2; if (glx.w !== vw || glx.h !== H || glx.dpr !== d) glx.size(vw, H, d); } wake();
 }
 // Where a sticker belongs at this scroll position, before anyone touches it. Page coordinates.
@@ -144,7 +147,7 @@ function show(s, turn) {
   if (open && open !== s) aim(open.o, 0); const was = open; open = s; s.back = was?.back || back; panel.className = ({red: 'ink', ink: 'red', cream: 'red', paper: 'red'})[view === 'list' ? 'cream' : LOOK[r.section]] || 'red';
   const more = g.description && norm(g.description) !== norm(r.what) ? g.description.length > 230 ? g.description.slice(0, 230).replace(/\s+\S*$/, '') + '…' : g.description : '', by = r.original ? el('a', {href: 'https://github.com/' + encodeURI(r.original)}, r.original.split('/')[0]) : 'Nexlevr';
   const facts = [['Made by', by], r.licence && ['Licence', LICENCE[r.licence] || r.licence], g.pushed_at && ['Last change', when(g.pushed_at)]].filter(Boolean), art = el('div', {className: 'big'}); if (!glx) art.append(el('img', {alt: '', src: pic(r.sticker)}));
-  const keys = [el('a', {className: 'stk ' + (panel.className === 'red' ? 'dark' : ''), href: safe(r.live || r.link)}, r.live ? 'Open the live site' : r.repo ? 'Open the repo' : 'Open it'), r.live && r.live !== r.link && el('a', {className: 'stk pale', href: safe(r.link)}, 'Open the repo'), r.original && el('a', {className: 'stk pale', href: 'https://github.com/' + encodeURI(r.original)}, 'See the original')];
+  const keys = [el('a', {className: 'stk ' + (panel.className === 'red' ? 'dark' : ''), href: safe(r.live || r.link)}, r.live ? 'Open the live site' : r.repo ? 'Open the repo' : 'Open ' + r.title), r.live && r.live !== r.link && el('a', {className: 'stk pale', href: safe(r.link)}, 'Open the repo'), r.original && el('a', {className: 'stk pale', href: 'https://github.com/' + encodeURI(r.original)}, 'See the original')];
   panel.replaceChildren(el('div', {className: 'in'}, art, el('div', {}, el('h2', {id: 'name', className: r.title.length > 13 ? 'long' : ''}, breaks(r.title)), el('p', {className: 'what'}, r.what), more && el('p', {className: 'about'}, more), el('dl', {}, facts.flatMap(([a, b]) => [el('dt', {}, a), el('dd', {}, b)])), el('div', {className: 'keys'}, keys)), list.length > 1 && el('div', {className: 'turn'}, el('button', {type: 'button', onclick: () => show(step(-1), true)}, 'Back: ' + step(-1).r.title), el('button', {type: 'button', onclick: () => show(step(1), true)}, 'Next: ' + step(1).r.title))),
     el('div', {className: 'top'}, el('button', {className: 'stk pale', type: 'button', id: 'shut', onclick: shut}, 'Stick it back')));
   root.classList.add('opened'); for (const x of document.querySelectorAll('header,.hero,main,.add,footer,#dock')) x.inert = true; panel.scrollTop = 0; tag.classList.remove('show'); history.replaceState(null, '', '#' + slug(r));
@@ -167,7 +170,7 @@ const settle = () => { if (data) { measure(); pile(); } }; document.fonts?.ready
 const keyed = r => ({...r, key: r.repo || r.title});
 function pile() { // the same title stickers as plain pictures, when there is no WebGL or the person prefers less motion
   if (glx && !calm) return; $('.pile')?.remove(); const tall = innerWidth / innerHeight < .85, H = $('.hero').getBoundingClientRect(), g = document.createRange(); g.selectNodeContents($('h1')); const t = g.getBoundingClientRect(), b = tall ? {left: 0, top: 0, width: H.width, height: H.height} : {left: t.left, top: t.top - H.top, width: t.width, height: t.height}, h = el('div', {className: 'pile', 'aria-hidden': 'true'});
-  items.slice(0, 6).forEach((r, i) => { const p = (tall ? TALL : WIDE)[i], k = p[2] * b.width, m = el('img', {alt: '', src: pic(r.sticker)}); m.style.cssText = `left:${b.left + p[0] * b.width - k / 2}px;top:${b.top + p[1] * b.height - k / 2}px;width:${k}px;height:${k}px;transform:rotate(${p[3]}deg)`; h.append(m); }); $('.hero').append(h);
+  pick(items, r => r).forEach((r, i) => { const p = (tall ? TALL : WIDE)[i], k = p[2] * b.width, m = el('img', {alt: '', src: pic(r.sticker)}); m.style.cssText = `left:${b.left + p[0] * b.width - k / 2}px;top:${b.top + p[1] * b.height - k / 2}px;width:${k}px;height:${k}px;transform:rotate(${p[3]}deg)`; h.append(m); }); $('.hero').append(h);
 }
 async function newest() { // repos made since the last hourly update show up at once, and every repo gets its latest description and date
   const res = await fetch(ORG); if (!res.ok) return; const all = (await res.json()).filter(x => !x.private); for (const x of all) about[x.full_name] = {description: x.description, pushed_at: x.pushed_at};

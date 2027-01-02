@@ -12,7 +12,7 @@ This repo is the front page of Nexlevr. It holds text, data and one skill. The o
 | `skill-stack.json` | The same 32 repos as data |
 | `llms.txt` | Short summary and links for AI tools |
 | `index.html` | Front page of the hosted version. It links to the three 3D pages. `.nojekyll` keeps the hosting simple |
-| `repos/` | The hosted master sheet. It reads `repos.json` from [Nexlevr/.github](https://github.com/Nexlevr/.github), so there is no data here |
+| `repos/` | The hosted master sheet. It reads `repos.json` from [Nexlevr/.github](https://github.com/Nexlevr/.github), so there is no data here. `sheet.js` is the page, `peel.js` draws the peeling stickers, and `stickers/` holds small copies of [Nexlevr-Assets/stickers](https://github.com/Nexlevr/Nexlevr-Assets/tree/main/stickers) |
 | `skills/nexlevr-world/` | The Nexlevr style as a skill: characters, look, words, 3D robot and examples |
 
 ## When you add a repo

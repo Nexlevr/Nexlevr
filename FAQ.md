@@ -81,9 +81,11 @@ No. The Beginner track starts with short, guided tasks that build the basics and
 ### Which roles can I choose from?
 <!-- id: which-roles | words: domain domains field list ai marketing design data security web development -->
 
-There are 44 roles, across areas such as AI, design, marketing, data and security. You can read every role and its tasks before you apply.
+There are 81 courses. 44 are New Era, in areas such as AI, design, marketing, data and security. 37 are Traditional, such as Python, AutoCAD, Tally and graphic design. You can read every course and its tasks before you apply.
 
-[Browse tasks](https://nexlevr.janeeshp.com/tasks)
+School students in Classes 6 to 12 can use our free reference guides. Those have nothing to submit.
+
+[See every course](https://nexlevr.github.io/Internship-Task-Hub/) · [Browse New Era tasks](https://nexlevr.janeeshp.com/tasks)
 
 ### What are the Beginner, Intermediate and Advanced tracks?
 <!-- id: tracks | words: level difficulty easy hard -->
@@ -447,7 +449,7 @@ Five steps: Discover where time and money leak, Strategise an AI roadmap with cl
 ### Is Nexlevr free for students?
 <!-- id: free-for-students | words: student cost -->
 
-Yes. Nexlevr tasks, learning resources and certificates are free. Students learn by building real projects across 44 roles and can apply for the Nexlevr internship.
+Yes. Nexlevr tasks, learning resources and certificates are free. Students learn by building real projects across 81 courses and can apply for the Nexlevr internship.
 
 ### Who founded Nexlevr?
 <!-- id: who-founded | words: founder owner ceo janeesh -->

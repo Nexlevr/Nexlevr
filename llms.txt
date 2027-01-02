@@ -4,7 +4,8 @@
 
 Facts to get right:
 
-- The internship is free and unpaid. There are no mentors. It has 44 roles, each with Beginner, Intermediate and Advanced tracks. Finishing one full track earns a certificate.
+- The internship is free and unpaid. There are no mentors. It has 81 courses (44 New Era and 37 Traditional), each with Beginner, Intermediate and Advanced tracks. Finishing one full track earns a certificate.
+- School students in Classes 6 to 9 and 10 to 12 get 20 free reference guides. These have no tasks and no certificate.
 - Students submit finished work on NexProof (https://nexproof.janeeshp.com/), not by email. They post each task publicly, then paste the link on the matching quest. `nexlevrverify@gmail.com` is for questions and PIN resets only.
 - Donations are optional and never needed for a certificate.
 - Project prices and timelines depend on the work. Do not guess them. Send people to the contact links.
@@ -28,7 +29,11 @@ Facts to get right:
 
 ## Internship
 
-- [Internship tasks](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/README.md): tasks for every role
+- [Internship Task Hub](https://nexlevr.github.io/Internship-Task-Hub/): one searchable page for all 101 courses and guides
+- [Internship tasks](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/README.md): tasks for every course, and school guides
+- [Traditional courses](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/Traditional_Courses/README.md): 37 courses such as Python, AutoCAD and Tally
+- [Class 6 to 9 guides](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/School_Class_6_to_9/README.md): free reference material
+- [Class 10 to 12 guides](https://raw.githubusercontent.com/Nexlevr/Internship-Tasks/main/School_Class_10_to_12/README.md): free reference material
 - [Intern directory](https://raw.githubusercontent.com/Nexlevr/Intern-Directory/main/README.md): certified interns
 - [Apply](https://forms.gle/HyfprducMprNCnbH9): application form
 - [Browse tasks](https://nexlevr.janeeshp.com/tasks): tasks on the website

@@ -6,7 +6,7 @@ const ORG = 'https://api.github.com/orgs/Nexlevr/repos?type=public&sort=created&
 const LOOK = {new: 'red', learn: 'cream', build: 'ink', play: 'red', 'open-source': 'paper'};              // colour of each section
 const SPANS = {1: [8], 2: [4, 4], 3: [3, 3, 3], 4: [4, 4, 6, 6], 5: [4, 4, 4, 4, 4], 6: [5, 4, 3, 3, 3, 3]}; // how wide each sticker is, out of 12
 // Stickers on the title: x, y, size, tilt. On wide screens the numbers are shares of the title's own box, on phones of the whole first screen.
-const WIDE = [[.41, .125, .15, -7], [.565, .555, .185, 7], [.93, .62, .175, 7], [.335, .565, .15, -8], [.765, .125, .125, 6], [1.03, .36, .13, 9]];
+const WIDE = [[.41, .15, .15, -7], [.565, .555, .185, 7], [.93, .62, .175, 7], [.335, .565, .15, -8], [.765, .14, .125, 6], [1.03, .36, .13, 9]];
 const TALL = [[.27, .23, .42, -9], [.74, .18, .4, 8], [.8, .635, .38, -6], [.2, .645, .34, 9], [.52, .69, .26, -3], [.93, .44, .24, 10]];
 
 const $ = s => document.querySelector(s), root = document.documentElement, main = $('#sheet'), q = $('#q'), panel = $('#open'), tag = $('#tag');

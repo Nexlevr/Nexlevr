@@ -7,7 +7,7 @@
 <a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Browse the internship tasks"></a>
 <a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
 <a href="https://cal.com/janeesh"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp" width="270" alt="Book a call about a business project"></a>
-<a href="SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp" width="270" alt="Open the Skill Stack: 32 top public repos"></a>
+<a href="SKILL-STACK.md"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp" width="270" alt="Open the Skill Stack: top public repos"></a>
 <a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp" width="270" alt="Get Nexlevr stickers and brand art"></a>
 </p>
 
@@ -49,8 +49,8 @@ Many businesses know AI matters but don't know where to start, or lack the team 
 Students often finish courses with no real experience and nothing to show employers. Nexlevr offers a **free, remote, self-paced internship** built around proof of work: learn from curated free resources, complete real-world tasks, share your results publicly, and earn a verifiable certificate.
 
 - **100% Free to Join:** No registration or certificate fees. Optional donations help keep resources free for future learners.
-- **81 Courses to Choose From:** 44 New Era courses across AI, design, marketing, data and security, and 37 Traditional courses such as Python, AutoCAD and Tally—each structured into **Beginner**, **Intermediate**, and **Advanced** tracks.
-- **For School Students:** 15 free guides on working with AI, for [Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9) and [Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12). Nothing to submit. [See every course →](https://nexlevr.github.io/Internship-Task-Hub/)
+- **Two Types of Course:** New Era courses across AI, design, marketing, data and security, and Traditional courses such as Python, AutoCAD and Tally—each structured into **Beginner**, **Intermediate**, and **Advanced** tracks.
+- **For School Students:** Free guides on working with AI, for [Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9) and [Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12). Nothing to submit. [See every course →](https://nexlevr.github.io/Internship-Task-Hub/)
 - **Free Resources Included:** Curated guides, tools, and learning materials for every role.
 - **Real Proof of Work:** Public posts, demos, code, and projects you can show to colleges and recruiters.
 - **Verifiable Certificate:** Issued with a unique certificate ID (e.g., `NEX2600001`) that anyone can verify.
@@ -110,3 +110,6 @@ Donations are optional and never needed for a certificate. [Support free learnin
 [![GitHub](https://img.shields.io/badge/GitHub-Nexlevr-DC1411?style=flat-square&logo=github&logoColor=white)](https://github.com/Nexlevr)
 
 </div>
+
+<!-- see-every-repo -->
+<p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>

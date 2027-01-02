@@ -23,7 +23,7 @@ Nexlevr is a digital marketing, design and AI strategy studio founded by Janeesh
 
 **How a project runs, always in this order:** Discover, Strategise, Build, Launch, Scale.
 
-**Internship:** free and unpaid, no mentor, 81 courses (44 New Era, 37 Traditional), three tracks each. One full track earns a certificate anyone can check.
+**Internship:** free and unpaid, no mentor, New Era and Traditional courses, three tracks each. One full track earns a certificate anyone can check.
 
 ## Who to contact
 

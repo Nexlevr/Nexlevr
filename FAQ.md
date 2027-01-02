@@ -81,9 +81,9 @@ No. The Beginner track starts with short, guided tasks that build the basics and
 ### Which roles can I choose from?
 <!-- id: which-roles | words: domain domains field list ai marketing design data security web development -->
 
-There are 81 courses. 44 are New Era, in areas such as AI, design, marketing, data and security. 37 are Traditional, such as Python, AutoCAD, Tally and graphic design. You can read every course and its tasks before you apply.
+There are two types of course. New Era covers areas such as AI, design, marketing, data and security. Traditional covers skills such as Python, AutoCAD, Tally and graphic design. You can read every course and its tasks before you apply.
 
-School students in Classes 6 to 12 can use our 15 free guides on working with AI. Those have nothing to submit.
+School students in Classes 6 to 12 can use our free guides on working with AI. Those have nothing to submit.
 
 [See every course](https://nexlevr.github.io/Internship-Task-Hub/) · [Browse New Era tasks](https://nexlevr.janeeshp.com/tasks)
 
@@ -449,7 +449,7 @@ Five steps: Discover where time and money leak, Strategise an AI roadmap with cl
 ### Is Nexlevr free for students?
 <!-- id: free-for-students | words: student cost -->
 
-Yes. Nexlevr tasks, learning resources and certificates are free. Students learn by building real projects across 81 courses and can apply for the Nexlevr internship.
+Yes. Nexlevr tasks, learning resources and certificates are free. Students learn by building real projects and can apply for the Nexlevr internship.
 
 ### Who founded Nexlevr?
 <!-- id: who-founded | words: founder owner ceo janeesh -->

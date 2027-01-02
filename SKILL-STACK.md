@@ -1,6 +1,6 @@
 <h1 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/skill-stack.webp" alt="NexLevr Skill Stack" width="100%"></h1>
 
-32 of the best public repos on GitHub, for two kinds of builders: students who need proof of work, and business owners who need hours back.
+Some of the best public repos on GitHub, for two kinds of builders: students who need proof of work, and business owners who need hours back.
 
 Pick one path. Do the first win. Then try a combo.
 

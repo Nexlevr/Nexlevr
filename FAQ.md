@@ -83,7 +83,7 @@ No. The Beginner track starts with short, guided tasks that build the basics and
 
 There are 81 courses. 44 are New Era, in areas such as AI, design, marketing, data and security. 37 are Traditional, such as Python, AutoCAD, Tally and graphic design. You can read every course and its tasks before you apply.
 
-School students in Classes 6 to 12 can use our free reference guides. Those have nothing to submit.
+School students in Classes 6 to 12 can use our 15 free guides on working with AI. Those have nothing to submit.
 
 [See every course](https://nexlevr.github.io/Internship-Task-Hub/) · [Browse New Era tasks](https://nexlevr.janeeshp.com/tasks)
 

@@ -50,7 +50,7 @@ Students often finish courses with no real experience and nothing to show employ
 
 - **100% Free to Join:** No registration or certificate fees. Optional donations help keep resources free for future learners.
 - **81 Courses to Choose From:** 44 New Era courses across AI, design, marketing, data and security, and 37 Traditional courses such as Python, AutoCAD and Tally—each structured into **Beginner**, **Intermediate**, and **Advanced** tracks.
-- **For School Students:** 20 free reference guides for [Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9) and [Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12). Nothing to submit. [See every course →](https://nexlevr.github.io/Internship-Task-Hub/)
+- **For School Students:** 15 free guides on working with AI, for [Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9) and [Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12). Nothing to submit. [See every course →](https://nexlevr.github.io/Internship-Task-Hub/)
 - **Free Resources Included:** Curated guides, tools, and learning materials for every role.
 - **Real Proof of Work:** Public posts, demos, code, and projects you can show to colleges and recruiters.
 - **Verifiable Certificate:** Issued with a unique certificate ID (e.g., `NEX2600001`) that anyone can verify.

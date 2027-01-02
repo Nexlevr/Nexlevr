@@ -11,7 +11,7 @@
 <a href="https://github.com/Nexlevr/Nexlevr-Assets"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp" width="270" alt="Get Nexlevr stickers and brand art"></a>
 </p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=8QTNz8EJdN0"><strong>Watch how the internship works (YouTube)</strong></a> &nbsp;|&nbsp; <a href="llms.txt"><strong>Using an AI assistant? Give it llms.txt</strong></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=8QTNz8EJdN0"><strong>Watch how the internship works (YouTube)</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>See every repo</strong></a> &nbsp;|&nbsp; <a href="llms.txt"><strong>Using an AI assistant? Give it llms.txt</strong></a></p>
 
 ---
 

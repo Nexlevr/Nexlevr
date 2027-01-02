@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Nexlevr master sheet: every repo in one place</title>
+<meta name="description" content="Search every public Nexlevr repo: courses, AI guides, tools, 3D sites and the open-source projects we recommend.">
+<link rel="icon" href="../skills/nexlevr-world/assets/icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nexlevr">
+<meta property="og:title" content="The Nexlevr master sheet"><meta property="og:description" content="Every public Nexlevr repo in one place.">
+<meta property="og:url" content="https://nexlevr.github.io/Nexlevr/repos/"><meta property="og:image" content="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/everything-nexlevr.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="fonts/anton.woff2" crossorigin>
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Space Grotesk";font-weight:500;src:url(fonts/space-grotesk-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Space Grotesk";font-weight:700;src:url(fonts/space-grotesk-700.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--red:#dc1411;--deep:#b40c0a;--ink:#13110f;--cream:#fbeeda;--paper:#fffaf1;--line:#e6d6bc;--pad:clamp(18px,4vw,64px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.45 "Space Grotesk",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+header{display:flex;align-items:center;gap:22px;padding:14px var(--pad);background:var(--cream)}
+header img{display:block;width:70px;height:auto}header a:first-child{margin-right:auto}
+header a:not(:first-child){font-weight:700;padding:10px 0;text-underline-offset:4px;text-decoration-thickness:2px}
+.hero{position:relative;overflow:hidden;background:var(--red);color:var(--cream);padding:clamp(38px,6vw,84px) var(--pad) clamp(64px,8vw,112px)}
+.hero:before{content:"";position:absolute;inset:0 0 0 30%;background:radial-gradient(circle,var(--deep) 32%,transparent 34%) 0 0/22px 22px;-webkit-mask:linear-gradient(90deg,transparent,#000 75%);mask:linear-gradient(90deg,transparent,#000 75%)}
+.torn{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:26px;fill:var(--paper)}
+.hero>div{position:relative;max-width:760px}
+h1{font:400 clamp(54px,9.4vw,132px)/.98 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.005em}
+.hero p{margin-top:16px;font-size:clamp(17px,1.7vw,22px);color:#fff;max-width:30em}
+.robot{position:absolute;right:clamp(0px,5vw,110px);bottom:44px;height:78%;width:auto;filter:drop-shadow(0 8px 10px #0004)}
+.search{display:flex;align-items:center;gap:12px;margin-top:28px;max-width:560px;background:#fff;color:var(--ink);border-radius:16px;padding:0 18px;box-shadow:0 5px 0 var(--ink)}
+.search svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.search input{flex:1;border:0;background:none;outline:0;height:60px;font-size:18px}.search input::placeholder{color:#6d645a}
+.search:focus-within{box-shadow:0 5px 0 var(--ink),0 0 0 4px #fff7}
+.bar{position:sticky;top:0;z-index:3;display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;padding:12px var(--pad);background:var(--paper);border-bottom:2px solid var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-right:auto;padding:3px}.chips::-webkit-scrollbar{display:none}
+.bar button{flex:none;border:2px solid var(--ink);background:none;border-radius:12px;padding:8px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.bar button:hover{background:var(--cream)}.bar button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.views{display:flex}.views button:first-child{border-radius:12px 0 0 12px;border-right:0}.views button:last-child{border-radius:0 12px 12px 0}
+main{padding:clamp(26px,4vw,52px) var(--pad) 70px;min-height:50vh}
+section+section{margin-top:clamp(44px,6vw,80px)}
+h2{font:400 clamp(36px,4.6vw,60px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase}
+section>p{margin:8px 0 22px;max-width:44em}
+h3{margin:30px 0 14px;font-size:21px;letter-spacing:-.02em}
+.cards{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr))}
+.card{display:flex;flex-direction:column;gap:10px}
+.card .pic{display:block;border-radius:6px;transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+.card img{display:block;width:100%;height:auto}
+@media(hover:hover){.card .pic:hover{transform:translateY(-5px) rotate(-.6deg)}}
+.card .plain{display:grid;align-content:end;gap:6px;aspect-ratio:64/43;padding:22px;background:var(--ink);color:#fff;text-decoration:none}
+.plain b{font:400 clamp(28px,2.6vw,38px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;color:var(--cream);overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:4px 16px;padding:0 8px;font-size:16px;font-weight:700}
+.links a{padding:6px 0;text-underline-offset:4px;text-decoration-thickness:2px}.links a:hover,td a:hover{color:var(--red)}
+.tablewrap{overflow-x:auto;border:2px solid var(--ink);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
+th{background:var(--ink);color:var(--cream);font-size:15px}tbody tr:hover{background:var(--cream)}
+td:first-child{font-weight:700}td a{text-underline-offset:3px}td a+a{margin-left:14px}
+.msg{padding:40px 0;max-width:34em}.msg h2{margin-bottom:10px}.msg button{margin-top:18px;border:0;border-radius:12px;background:var(--red);color:#fff;font-weight:700;padding:13px 22px;cursor:pointer}
+footer{display:flex;flex-wrap:wrap;gap:10px 32px;align-items:center;padding:32px var(--pad);background:var(--ink);color:var(--cream)}footer p{margin-right:auto;max-width:36em}footer a{font-weight:700;padding:8px 0;text-underline-offset:4px}footer :focus-visible{outline-color:var(--cream)}
+@media(max-width:900px){.robot{height:54%;opacity:.96;right:-20px;top:16px;bottom:auto}.hero>div{max-width:none}}
+@media(max-width:640px){.robot{display:none}header{gap:16px}header img{width:58px}.bar{position:static}.chips{width:100%}.views{width:100%}.views button{flex:1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><a href="https://nexlevr.janeeshp.com"><img src="../skills/nexlevr-world/assets/logo-ink.webp" alt="Nexlevr" width="72" height="52"></a><a href="https://github.com/Nexlevr">GitHub</a><a href="https://github.com/Nexlevr/.github/blob/main/CONTRIBUTING.md">Add a repo</a></header>
+<div class="hero">
+<img class="robot" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/60-robot-rocket-ride.webp" alt="">
+<div><h1>The master sheet</h1><p>Every public Nexlevr repo in one place. New ones show up here by themselves.</p>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search, like video or n8n" aria-label="Search every repo" autocomplete="off" maxlength="80"></label></div>
+<svg class="torn" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26V14l38-6 44 9 51-11 39 8 57-5 42 9 63-12 48 7 52-4 44 10 61-9 47 5 55-11 49 9 58-4 41 8 62-10 46 6 53-5 48 9 57-11 45 8 52-6 48 9V26z"/></svg>
+</div>
+<div class="bar"><div class="chips" id="chips" role="group" aria-label="Section"></div><div class="views" role="group" aria-label="Layout"><button data-view="cards" aria-pressed="true">Cards</button><button data-view="sheet" aria-pressed="false">Sheet</button></div></div>
+<main id="out" aria-live="polite"><div class="msg"><p>Opening the sheet…</p></div><noscript><p>Turn on JavaScript to search, or <a href="https://github.com/Nexlevr">see every repo on GitHub</a>.</p></noscript></main>
+<footer><p>Added a repo? It appears here on its own. Give it a description and a topic so it lands in the right place.</p><a href="https://github.com/Nexlevr/.github/blob/main/CONTRIBUTING.md">The rule</a><a href="https://github.com/Nexlevr/.github/blob/main/repos.json">The data</a><a href="https://cal.com/janeesh">Book a call</a></footer>
+<script>
+const SHEET='https://raw.githubusercontent.com/Nexlevr/.github/main/repos.json', ORG='https://api.github.com/orgs/Nexlevr/repos?type=public&sort=created&per_page=30';
+const $=s=>document.querySelector(s), out=$('#out'), q=$('#q');
+let data, section=location.hash.slice(1)||'all', view='cards';
+const el=(tag,props={},...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids.filter(k=>k!=null));return n};
+const safe=u=>/^https:\/\//.test(u||'')?u:'https://github.com/Nexlevr';
+const norm=s=>String(s||'').toLowerCase();
+const links=r=>[el('a',{href:safe(r.link)},r.repo?'Repo':'Open'),r.live&&r.live!==r.link?el('a',{href:safe(r.live)},'Live site'):null,r.original?el('a',{href:'https://github.com/'+encodeURI(r.original)},'Original'):null].filter(Boolean);
+links.label=(n,r)=>{n.forEach(a=>a.setAttribute('aria-label',`${r.title}: ${a.textContent.toLowerCase()}`));return n};
+function card(r){
+ const plain=()=>el('a',{className:'pic plain',href:safe(r.link)},el('b',{},r.title),el('span',{},r.what));
+ let pic=plain();
+ if(r.art){const img=el('img',{src:safe(r.art),alt:`${r.title}: ${r.what}`,loading:'lazy'});const a=el('a',{className:'pic',href:safe(r.live||r.link)},img);img.onerror=()=>a.replaceWith(plain());pic=a}
+ return el('article',{className:'card'},pic,el('div',{className:'links'},...links.label(links(r),r)));
+}
+function table(rows){
+ const names=Object.fromEntries(data.sections.map(s=>[s.id,s.nav]));
+ return el('div',{className:'tablewrap',tabIndex:0,role:'region',ariaLabel:'Master sheet'},el('table',{},el('thead',{},el('tr',{},...['Name','What it is','Section','Open'].map(t=>el('th',{scope:'col'},t)))),
+  el('tbody',{},...rows.map(r=>el('tr',{},el('td',{},r.title),el('td',{},r.what),el('td',{},names[r.section]||''),el('td',{},...links.label(links(r),r)))))));
+}
+function draw(){
+ if(!data)return;
+ const words=norm(q.value).split(/\s+/).filter(Boolean);
+ const rows=data.items.filter(r=>(section==='all'||words.length||r.section===section)&&words.every(w=>norm([r.title,r.what,r.repo,r.original,r.group,r.section].join(' ')).includes(w)));
+ const on=words.length?'all':section;
+ $('#chips').replaceChildren(...[{id:'all',nav:'Everything'},...data.sections.filter(s=>data.items.some(r=>r.section===s.id))].map(s=>el('button',{type:'button',ariaPressed:String(on===s.id),onclick(){section=s.id;q.value='';history.replaceState(null,'',s.id==='all'?location.pathname:'#'+s.id);draw();$(`#chips button[aria-pressed=true]`).focus()}},s.nav)));
+ if(!rows.length){out.replaceChildren(el('div',{className:'msg'},el('h2',{},'Nothing matches'),el('p',{},'Try a shorter word, or look through everything.'),el('button',{type:'button',onclick(){q.value='';section='all';draw();q.focus()}},'Show everything')));return}
+ if(view==='sheet'){out.replaceChildren(table(rows));return}
+ out.replaceChildren(...data.sections.map(s=>{
+  const mine=rows.filter(r=>r.section===s.id);if(!mine.length)return null;
+  const intro=s.intro.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1'), grid=x=>el('div',{className:'cards'},...x.map(card));
+  return el('section',{id:s.id},el('h2',{},s.title),el('p',{},intro),...(s.groups?s.groups.flatMap(g=>{const x=mine.filter(r=>r.group===g.id);return x.length?[el('h3',{},g.title),grid(x)]:[]}):[grid(mine)]));
+ }).filter(Boolean));
+}
+q.oninput=draw;
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;document.querySelectorAll('[data-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+// Repos added since the last hourly update appear at once.
+async function newest(){
+ const r=await fetch(ORG);if(!r.ok)return;
+ const known=new Set([...data.items.map(x=>norm(x.repo)),...data.ignore.map(norm)]), ids=new Set(data.items.map(x=>x.id).filter(Boolean)), places=new Set(data.sections.map(s=>s.id));
+ const fresh=(await r.json()).filter(x=>!x.private&&!known.has(norm(x.full_name))&&!ids.has(x.id)).map(x=>({repo:x.full_name,title:x.name.replace(/[-_.]+/g,' '),what:x.description||'New from Nexlevr',section:(x.topics||[]).find(t=>places.has(t)&&t!=='open-source')||'new',link:x.html_url,live:x.homepage||''}));
+ if(fresh.length){data.items.push(...fresh);draw()}
+}
+fetch(SHEET).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data=d;if(section!=='all'&&!d.sections.some(s=>s.id===section))section='all';draw();newest().catch(()=>{})})
+.catch(()=>out.replaceChildren(el('div',{className:'msg'},el('h2',{},'The sheet did not open'),el('p',{},'Check your connection and reload, or ',el('a',{href:'https://github.com/Nexlevr'},'see every repo on GitHub'),'.'))));
+</script>
+</body>
+</html>

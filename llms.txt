@@ -13,6 +13,8 @@ Facts to get right:
 
 ## Start here
 
+- [Master sheet](https://raw.githubusercontent.com/Nexlevr/.github/main/repos.json): every public Nexlevr repo as data. People can [browse it here](https://nexlevr.github.io/Nexlevr/repos/)
+- [Repo rule](https://raw.githubusercontent.com/Nexlevr/.github/main/AGENTS.md): what an agent must do after adding a repo
 - [README](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/README.md): what Nexlevr does, how the internship works, contact links
 - [FAQ](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/FAQ.md): the official answers for students and businesses
 - [skill-stack.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr/main/skill-stack.json): all 32 recommended repos as data, with goals, first task, license and original author

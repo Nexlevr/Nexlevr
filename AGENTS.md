@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-This repo is the front page of Nexlevr. It holds text, data and one skill. The only code is `index.html` and `skills/nexlevr-world/`, and it needs no build step.
+This repo is the front page of Nexlevr. It holds text, data and one skill. The only code is `index.html`, `repos/` and `skills/nexlevr-world/`, and it needs no build step.
 
 ## Files
 
@@ -12,7 +12,12 @@ This repo is the front page of Nexlevr. It holds text, data and one skill. The o
 | `skill-stack.json` | The same 32 repos as data |
 | `llms.txt` | Short summary and links for AI tools |
 | `index.html` | Front page of the hosted version. It links to the three 3D pages. `.nojekyll` keeps the hosting simple |
+| `repos/` | The hosted master sheet. It reads `repos.json` from [Nexlevr/.github](https://github.com/Nexlevr/.github), so there is no data here |
 | `skills/nexlevr-world/` | The Nexlevr style as a skill: characters, look, words, 3D robot and examples |
+
+## When you add a repo
+
+Every public Nexlevr repo must be in the [master sheet](https://nexlevr.github.io/Nexlevr/repos/). If you create, rename or delete one, update the sheet in the same task. Follow [AGENTS.md in Nexlevr/.github](https://github.com/Nexlevr/.github/blob/main/AGENTS.md): run `python3 scripts/sync.py`, then `--check`.
 
 ## When someone asks for a recommendation
 
